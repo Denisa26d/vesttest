@@ -1,0 +1,624 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "all",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 6113,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20800,
+      "sent_at": "2026-12-05T17:25:30.566489+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Șefa serviciului secret britanic MI6 avertizează în privința pericolului AI și susține că un conflict cu Rusia nu este inevitabil</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/mapamond/sefa-serviciului-secret-britanic-mi6-avertizeaza-in-privinta-pericolului-ai-si-sustine-ca-un-conflict-cu-rusia-nu-este-inevitabil-2280939/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Șefa serviciului secret britanic MI6 avertizează în privința pericolului AI și susține că un conflict cu Rusia nu este inevitabil",
+      "tokens": [
+        "avert",
+        "brita",
+        "confl",
+        "inevi",
+        "peric",
+        "privi",
+        "rusia",
+        "secre",
+        "sefa",
+        "servi",
+        "susti"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20801,
+      "sent_at": "2026-12-05T17:30:46.691533+00:00",
+      "sources": [
+        "Tribuna TM (Timiș)"
+      ],
+      "text": "📰 <b>Atenție, șoferi: sunt șanse să așteptați la frontiera dintre România și Serbia</b>\n📍 Tribuna TM (Timiș)\nhttps://tribunasnm.ro/2026/12/05/atentie-soferi-sunt-sanse-sa-asteptati-la-frontiera-dintre-romania-si-serbia/\n#Timis",
+      "title": "Atenție, șoferi: sunt șanse să așteptați la frontiera dintre România și Serbia",
+      "tokens": [
+        "astep",
+        "atent",
+        "front",
+        "roman",
+        "sanse",
+        "serbi",
+        "sofer"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20802,
+      "sent_at": "2026-12-05T17:35:30.381200+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Un singur punct scos de echipele din Timiș în runda din Liga 3. Șagul rămâne singura pe loc de play-off</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/un-singur-punct-scos-de-echipele-din-timis-in-runda-din-liga-3-sagul-ramane-singura-pe-loc-de-play-off/05/12/2026\n#Timis",
+      "title": "Un singur punct scos de echipele din Timiș în runda din Liga 3. Șagul rămâne singura pe loc de play-off",
+      "tokens": [
+        "echip",
+        "liga",
+        "play",
+        "punct",
+        "raman",
+        "runda",
+        "sagul",
+        "scos",
+        "singu",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20803,
+      "sent_at": "2026-12-05T17:40:36.093900+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Bolojan: Conducerea PSD știa precis că urmează indexarea impozitelor locale. A încercat să o treacă pe sub radar</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/romania/bolojan-conducerea-psd-stia-precis-ca-urmeaza-indexarea-impozitelor-locale-a-incercat-sa-o-treaca-pe-sub-radar-2280951/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Bolojan: Conducerea PSD știa precis că urmează indexarea impozitelor locale. A încercat să o treacă pe sub radar",
+      "tokens": [
+        "boloj",
+        "condu",
+        "impoz",
+        "incer",
+        "index",
+        "local",
+        "preci",
+        "radar",
+        "stia",
+        "treac",
+        "urmea"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20804,
+      "sent_at": "2026-12-05T18:00:53.477860+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Jale la Spitalul Județean Timișoara. Peste 130 de oameni căzuți pe străzile și trotuarele acoperite cu polei în oraș au ajuns la Urgențe cu fracturi și traumatisme</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/jale-la-spitalul-judetean-timisoara-peste-130-de-oameni-cazuti-pe-strazile-si-trotuarele-acoperite-cu-polei-in-oras-au-ajuns-la-urgente-cu-fracturi-si-traumatisme/05/12/2026\n#Timis",
+      "title": "Jale la Spitalul Județean Timișoara. Peste 130 de oameni căzuți pe străzile și trotuarele acoperite cu polei în oraș au ajuns la Urgențe cu fracturi și traumatisme",
+      "tokens": [
+        "acope",
+        "ajuns",
+        "cazut",
+        "fract",
+        "jale",
+        "judet",
+        "oamen",
+        "oras",
+        "polei",
+        "spita",
+        "straz",
+        "timis",
+        "traum",
+        "trotu",
+        "urgen"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20805,
+      "sent_at": "2026-12-05T18:10:34.312608+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Arădencele, învinse pe terenul campioanelor: Rapid București – FCC UAV Baschet Arad: 93-57</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/aradencele-invinse-pe-terenul-campioanelor-rapid-bucuresti-fcc-uav-baschet-arad-93-57/\n#Arad",
+      "title": "Arădencele, învinse pe terenul campioanelor: Rapid București – FCC UAV Baschet Arad: 93-57",
+      "tokens": [
+        "arad",
+        "arade",
+        "basch",
+        "bucur",
+        "campi",
+        "invin",
+        "rapid",
+        "teren"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20806,
+      "sent_at": "2026-12-05T18:10:34.312608+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Tatăl lui Elon Musk a fost internat la un spital din Roma. Ce spun medicii</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/tatal-lui-elon-musk-a-fost-internat-la-un-spital-din-roma-ce-spun-medicii-4067129\n#National",
+      "title": "Tatăl lui Elon Musk a fost internat la un spital din Roma. Ce spun medicii",
+      "tokens": [
+        "elon",
+        "inter",
+        "medic",
+        "musk",
+        "roma",
+        "spita",
+        "spun",
+        "tatal"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20807,
+      "sent_at": "2026-12-05T18:15:37.301858+00:00",
+      "sources": [
+        "Arad24 (Arad)"
+      ],
+      "text": "📰 <b>Universitatea „Aurel Vlaicu”, o prezență activă în comunitatea arădeană</b>\n📍 Arad24 (Arad)\nhttps://arad24.net/2026/12/05/universitatea-aurel-vlaicu-o-prezenta-activa-in-comunitatea-aradeana/\n#Arad",
+      "title": "Universitatea „Aurel Vlaicu”, o prezență activă în comunitatea arădeană",
+      "tokens": [
+        "activ",
+        "arade",
+        "aurel",
+        "comun",
+        "preze",
+        "unive",
+        "vlaic"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20808,
+      "sent_at": "2026-12-05T18:25:27.047325+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Mihalcea știe unde „se va juca” meciul cu FC Voluntari</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/ut-arad/mihalcea-stie-unde-se-va-juca-meciul-cu-fc-voluntari-2280957/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Mihalcea știe unde „se va juca” meciul cu FC Voluntari",
+      "tokens": [
+        "juca",
+        "meciu",
+        "mihal",
+        "stie",
+        "volun"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20809,
+      "sent_at": "2026-12-05T18:45:34.169226+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Secretele afacerii eșuate la UTA</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/ut-arad/secretele-afacerii-esuate-la-uta-2280966/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Secretele afacerii eșuate la UTA",
+      "tokens": [
+        "aface",
+        "esuat",
+        "secre"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20810,
+      "sent_at": "2026-12-05T18:45:34.169226+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Ofițeri de poliție, anchetați într-un dosar de contrabandă cu țigarete. Procurorii îi acuză de constituirea unui grup infracțional organizat, contrabandă, darea de mită în formă continuată și divulgarea informațiilor secrete de serviciu</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/ofiteri-de-politie-anchetati-intr-un-dosar-de-contrabanda-cu-tigarete-procurorii-ii-acuza-de-constituirea-unui-grup-infractional-organizat-contrabanda-darea-de-mita-in-forma-continuata-si-divulgar.html\n#National",
+      "title": "Ofițeri de poliție, anchetați într-un dosar de contrabandă cu țigarete. Procurorii îi acuză de constituirea unui grup infracțional organizat, contrabandă, darea de mită în formă continuată și divulgarea informațiilor secrete de serviciu",
+      "tokens": [
+        "acuza",
+        "anche",
+        "const",
+        "conti",
+        "contr",
+        "darea",
+        "divul",
+        "dosar",
+        "forma",
+        "grup",
+        "infor",
+        "infra",
+        "mita",
+        "ofite",
+        "organ",
+        "polit",
+        "procu",
+        "secre",
+        "servi",
+        "tigar"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20811,
+      "sent_at": "2026-12-05T18:50:34.735774+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Revelionul Seniorilor, organizat la Recaș. Petrecere de Anul Nou pentru pensionari, cu prețuri diferențiate în funcție de vârstă</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/revelionul-seniorilor-organizat-la-recas-petrecere-de-anul-nou-pentru-pensionari-cu-preturi-diferentiate-in-functie-de-varsta/\n#Timis",
+      "title": "Revelionul Seniorilor, organizat la Recaș. Petrecere de Anul Nou pentru pensionari, cu prețuri diferențiate în funcție de vârstă",
+      "tokens": [
+        "difer",
+        "funct",
+        "organ",
+        "pensi",
+        "petre",
+        "pretu",
+        "recas",
+        "revel",
+        "senio",
+        "varst"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20812,
+      "sent_at": "2026-12-05T18:50:34.735774+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Atac terorist la un sit minier al companiei canadiene Barrick din Pakistan. Cel puțin opt morți</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/atac-terorist-la-un-sit-minier-al-companiei-canadiene-barrick-din-pakistan.html\n#National",
+      "title": "Atac terorist la un sit minier al companiei canadiene Barrick din Pakistan. Cel puțin opt morți",
+      "tokens": [
+        "atac",
+        "barri",
+        "canad",
+        "compa",
+        "minie",
+        "morti",
+        "pakis",
+        "putin",
+        "teror"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "hunedoara"
+      ],
+      "message_id": 20813,
+      "sent_at": "2026-12-05T18:55:29.019550+00:00",
+      "sources": [
+        "Timișoara Știri (Timiș)"
+      ],
+      "text": "📰 <b></b>\n📍 Timișoara Știri (Timiș)\nhttps://www.timisoarastiri.ro/122940-2/\n#Hunedoara",
+      "title": "",
+      "tokens": []
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20814,
+      "sent_at": "2026-12-05T19:15:34.170681+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Victorie alb-violetă în Giulești. Politehnica Timișoara, la al treilea meci cu 100 de puncte puse pe tabelă în acest campionat</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/victorie-alb-violeta-in-giulesti-politehnica-timisoara-la-al-treilea-meci-cu-100-de-puncte-puse-pe-tabela-in-acest-campionat/05/12/2026\n#Timis",
+      "title": "Victorie alb-violetă în Giulești. Politehnica Timișoara, la al treilea meci cu 100 de puncte puse pe tabelă în acest campionat",
+      "tokens": [
+        "campi",
+        "giule",
+        "meci",
+        "polit",
+        "punct",
+        "puse",
+        "tabel",
+        "timis",
+        "treil",
+        "victo",
+        "viole"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20815,
+      "sent_at": "2026-12-05T19:15:34.170681+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>YouTube ar putea să nu mai plătească drepturi de autor pentru muzica realizată cu AI şi să introducă un detector pentru voci clonate</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/mapamond/youtube-ar-putea-sa-nu-mai-plateasca-drepturi-de-autor-pentru-muzica-realizata-cu-ai-si-sa-introduca-un-detector-pentru-voci-clonate-2280975/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "YouTube ar putea să nu mai plătească drepturi de autor pentru muzica realizată cu AI şi să introducă un detector pentru voci clonate",
+      "tokens": [
+        "autor",
+        "clona",
+        "detec",
+        "drept",
+        "intro",
+        "muzic",
+        "plate",
+        "putea",
+        "reali",
+        "voci",
+        "youtu"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20816,
+      "sent_at": "2026-12-05T19:20:34.985772+00:00",
+      "sources": [
+        "Adevarul (National)"
+      ],
+      "text": "🚨 <b>Rețea uriașă de contrabandă cu țigări, protejată din interiorul Poliției. Un ofițer și un fost polițist, reținuți în dosar</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/stiri-locale/craiova/retea-uriasa-de-contrabanda-cu-tigari-protejata-2576832.html\n#National",
+      "title": "Rețea uriașă de contrabandă cu țigări, protejată din interiorul Poliției. Un ofițer și un fost polițist, reținuți în dosar",
+      "tokens": [
+        "contr",
+        "dosar",
+        "inter",
+        "ofite",
+        "polit",
+        "prote",
+        "retea",
+        "retin",
+        "tigar",
+        "urias"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20817,
+      "sent_at": "2026-12-05T19:30:49.553284+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "📰 <b>„Pașaportul Târgurilor de Crăciun”. Concurs lansat de târgurile Brașov, Sibiu, Oradea și Timișoara pentru vizitatori. Bifezi cel puțin două dintre ele și poți câștiga opt city break-uri pentru două persoane</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/pasaportul-targurilor-de-craciun-concurs-lansat-de-targurile-brasov-sibiu-oradea-si-timisoara-pentru-vizitatori-bifezi-cel-putin-doua-dintre-ele-si-poti-castiga-opt-city-break-ur.html\n#Timis",
+      "title": "„Pașaportul Târgurilor de Crăciun”. Concurs lansat de târgurile Brașov, Sibiu, Oradea și Timișoara pentru vizitatori. Bifezi cel puțin două dintre ele și poți câștiga opt city break-uri pentru două persoane",
+      "tokens": [
+        "bifez",
+        "braso",
+        "break",
+        "casti",
+        "city",
+        "concu",
+        "craci",
+        "lansa",
+        "orade",
+        "pasap",
+        "perso",
+        "poti",
+        "putin",
+        "sibiu",
+        "targu",
+        "timis",
+        "vizit"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Adevarul (National)",
+          "https://adevarul.ro/stiri-interne/evenimente/perchezitii-in-romania-si-olanda-intr-un-dosar-de-2576836.html"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20818,
+      "sent_at": "2026-12-05T19:45:39.268076+00:00",
+      "sources": [
+        "Digi24 (National)",
+        "Adevarul (National)"
+      ],
+      "text": "🚨 <b>Operațiunea „Autostrada”: Percheziții în România și Olanda într-un dosar de fraudă cu TVA la vânzarea de mașini second-hand</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/externe/ue/operatiunea-autostrada-perchezitii-in-romania-si-olanda-intr-un-dosar-de-frauda-cu-tva-la-vanzarea-de-masini-second-hand-4067193\n#National",
+      "title": "Operațiunea „Autostrada”: Percheziții în România și Olanda într-un dosar de fraudă cu TVA la vânzarea de mașini second-hand",
+      "tokens": [
+        "autos",
+        "dosar",
+        "fraud",
+        "hand",
+        "masin",
+        "oland",
+        "opera",
+        "perch",
+        "roman",
+        "secon",
+        "vanza"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20819,
+      "sent_at": "2026-12-05T19:50:36.542444+00:00",
+      "sources": [
+        "Timișoara Știri (Timiș)"
+      ],
+      "text": "📰 <b></b>\n📍 Timișoara Știri (Timiș)\nhttps://www.timisoarastiri.ro/122944-2/\n#Timis",
+      "title": "",
+      "tokens": []
+    },
+    {
+      "extras": [
+        [
+          "HotNews (National)",
+          "https://hotnews.ro/nidal-hasan-a-fost-executat-pentru-atacul-de-la-fort-hood-este-prima-executie-prin-impuscare-in-armata-sua-de-la-al-doilea-razboi-mondial-2423336"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20820,
+      "sent_at": "2026-12-05T19:50:36.542444+00:00",
+      "sources": [
+        "Digi24 (National)",
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Un pluton de execuţie l-a împuşcat pe Nidal Hasan, autorul atacului sângeros de la Fort Hood</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/externe/sua/un-pluton-de-executie-l-a-impuscat-pe-nidal-hasan-autorul-atacului-sangeros-de-la-fort-hood-4067201\n#National",
+      "title": "Un pluton de execuţie l-a împuşcat pe Nidal Hasan, autorul atacului sângeros de la Fort Hood",
+      "tokens": [
+        "atacu",
+        "autor",
+        "execu",
+        "fort",
+        "hasan",
+        "hood",
+        "impus",
+        "nidal",
+        "pluto",
+        "sange"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20821,
+      "sent_at": "2026-12-05T20:00:57.390630+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "📰 <b>De unde vin ofițerii SRI | Studenți din toată țara, viitori angajați ai serviciului secret. SRI și-a făcut secții în toate marile universități civile din București, Cluj, Iași, Timișoara, Constanța și Târgu Mureș</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/cum-devii-ofiter-sri-studenti-din-cele-mai-mari-universitati-civile-din-toata-tara-viitori-angajati-ai-serviciului-secret-care-sunt-conditiile-si-obligatiile-tinerilor-care-se-inscriu-la-facultati.html\n#Timis",
+      "title": "De unde vin ofițerii SRI | Studenți din toată țara, viitori angajați ai serviciului secret. SRI și-a făcut secții în toate marile universități civile din București, Cluj, Iași, Timișoara, Constanța și Târgu Mureș",
+      "tokens": [
+        "angaj",
+        "bucur",
+        "civil",
+        "cluj",
+        "const",
+        "iasi",
+        "maril",
+        "mures",
+        "ofite",
+        "secre",
+        "secti",
+        "servi",
+        "stude",
+        "tara",
+        "targu",
+        "timis",
+        "toata",
+        "unive",
+        "viito"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20822,
+      "sent_at": "2026-12-05T20:05:27.512472+00:00",
+      "sources": [
+        "Antena3 (National)"
+      ],
+      "text": "🚨 <b>Nidal Hasan a fost executat chiar în baza militară unde a ucis 13 oameni, în 2009. Familiile victimelor au fost de față</b>\n📍 Antena3 (National)\nhttps://www.antena3.ro/externe/nidal-hasan-a-fost-executat-chiar-in-baza-militara-unde-a-ucis-13-oameni-in-2009-familiile-victimelor-au-fost-de-fata-813850.html\n#National",
+      "title": "Nidal Hasan a fost executat chiar în baza militară unde a ucis 13 oameni, în 2009. Familiile victimelor au fost de față",
+      "tokens": [
+        "2009",
+        "baza",
+        "chiar",
+        "execu",
+        "famil",
+        "fata",
+        "hasan",
+        "milit",
+        "nidal",
+        "oamen",
+        "ucis",
+        "victi"
+      ]
+    }
+  ],
+  "update_offset": 276766161
+}
