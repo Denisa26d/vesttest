@@ -1,0 +1,592 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "all",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 6373,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20921,
+      "sent_at": "2026-12-06T15:05:34.504847+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Poleiul pune în pericol pietonii. Medicii de la Spitalul CF Timișoara avertizează asupra riscului de fracturi, în special la vârstnici</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/poleiul-pune-in-pericol-pietonii-medicii-de-la-spitalul-cf-timisoara-avertizeaza-asupra-riscului-de-fracturi-in-special-la-varstnici/\n#Timis",
+      "title": "Poleiul pune în pericol pietonii. Medicii de la Spitalul CF Timișoara avertizează asupra riscului de fracturi, în special la vârstnici",
+      "tokens": [
+        "asupr",
+        "avert",
+        "fract",
+        "medic",
+        "peric",
+        "pieto",
+        "polei",
+        "pune",
+        "riscu",
+        "speci",
+        "spita",
+        "timis",
+        "varst"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20922,
+      "sent_at": "2026-12-06T15:05:34.504847+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Fără apă și căldură, luni, în Micălaca</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/fara-apa-si-caldura-luni-in-micalaca-2281098/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Fără apă și căldură, luni, în Micălaca",
+      "tokens": [
+        "caldu",
+        "luni",
+        "mical"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "caras-severin"
+      ],
+      "message_id": 20923,
+      "sent_at": "2026-12-06T15:10:34.990127+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Accident frontal pe DN 6, în Caraș-Severin. Două persoane au fost rănite, la Buchin</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/accident-frontal-pe-dn-6-in-caras-severin-doua-persoane-au-fost-ranite-la-buchin/\n#CarasSeverin",
+      "title": "Accident frontal pe DN 6, în Caraș-Severin. Două persoane au fost rănite, la Buchin",
+      "tokens": [
+        "accid",
+        "buchi",
+        "caras",
+        "front",
+        "perso",
+        "ranit",
+        "sever"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20924,
+      "sent_at": "2026-12-06T15:25:31.342846+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Semifinala Cupei României la rugby dintre SCM USV Timișoara și CS Dinamo București, amânată din cauza vremii nefavorabile</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/semifinala-cupei-romaniei-la-rugby-dintre-scm-usv-timisoara-si-cs-dinamo-bucuresti-amanata-din-cauza-vremii-nefavorabile/\n#Timis",
+      "title": "Semifinala Cupei României la rugby dintre SCM USV Timișoara și CS Dinamo București, amânată din cauza vremii nefavorabile",
+      "tokens": [
+        "amana",
+        "bucur",
+        "cauza",
+        "cupei",
+        "dinam",
+        "nefav",
+        "roman",
+        "rugby",
+        "semif",
+        "timis",
+        "vremi"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20925,
+      "sent_at": "2026-12-06T15:25:31.342846+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Arta contemporană, punte culturală între România și Republica Coreea: Facultatea de Arte și Design din cadrul UVT consolidează parteneriatele internaționale</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/arta-contemporana-punte-culturala-intre-romania-si-republica-coreea-facultatea-de-arte-si-design-din-cadrul-uvt-consolideaza-parteneriatele-internationale/\n#Timis",
+      "title": "Arta contemporană, punte culturală între România și Republica Coreea: Facultatea de Arte și Design din cadrul UVT consolidează parteneriatele internaționale",
+      "tokens": [
+        "arta",
+        "arte",
+        "cadru",
+        "conso",
+        "conte",
+        "coree",
+        "cultu",
+        "desig",
+        "facul",
+        "inter",
+        "parte",
+        "punte",
+        "repub",
+        "roman"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20926,
+      "sent_at": "2026-12-06T15:30:44.492654+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Frigul și poleiul persistă la Arad</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/frigul-si-poleiul-persista-la-arad-2281107/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Frigul și poleiul persistă la Arad",
+      "tokens": [
+        "arad",
+        "frigu",
+        "persi",
+        "polei"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20927,
+      "sent_at": "2026-12-06T15:35:26.622033+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>S-a dat alarma în Timiș. Fată de 14 ani căutată de polițiști. Dacă o vezi, sună la 112!</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/s-a-dat-alarma-in-timis-fata-de-14-ani-cautata-de-politisti-daca-o-vezi-suna-la-112/06/12/2026\n#Timis",
+      "title": "S-a dat alarma în Timiș. Fată de 14 ani căutată de polițiști. Dacă o vezi, sună la 112!",
+      "tokens": [
+        "alarm",
+        "cauta",
+        "daca",
+        "fata",
+        "polit",
+        "suna",
+        "timis",
+        "vezi"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20928,
+      "sent_at": "2026-12-06T15:35:26.622033+00:00",
+      "sources": [
+        "Tribuna TM (Timiș)"
+      ],
+      "text": "📰 <b>Alertă în Timiș: O minoră este dată dispărută de trei zile!</b>\n📍 Tribuna TM (Timiș)\nhttps://tribunasnm.ro/2026/12/06/alerta-in-timis-o-minora-este-data-disparuta-de-trei-zile/\n#Timis",
+      "title": "Alertă în Timiș: O minoră este dată dispărută de trei zile!",
+      "tokens": [
+        "alert",
+        "data",
+        "dispa",
+        "minor",
+        "timis",
+        "trei",
+        "zile"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20929,
+      "sent_at": "2026-12-06T15:50:46.149229+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Patru cazuri de violență domestică în două zile, în Arad</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/patru-cazuri-de-violenta-domestica-in-doua-zile-in-arad-2281125/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Patru cazuri de violență domestică în două zile, în Arad",
+      "tokens": [
+        "arad",
+        "cazur",
+        "domes",
+        "patru",
+        "viole",
+        "zile"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20930,
+      "sent_at": "2026-12-06T16:00:56.658232+00:00",
+      "sources": [
+        "Tribuna TM (Timiș)"
+      ],
+      "text": "📰 <b>Copil de 11 ani din Cenad, bătut crunt de un grup de băieți</b>\n📍 Tribuna TM (Timiș)\nhttps://tribunasnm.ro/2026/12/06/copil-de-11-ani-din-cenad-batut-crunt-de-un-grup-de-baieti/\n#Timis",
+      "title": "Copil de 11 ani din Cenad, bătut crunt de un grup de băieți",
+      "tokens": [
+        "baiet",
+        "batut",
+        "cenad",
+        "copil",
+        "crunt",
+        "grup"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20931,
+      "sent_at": "2026-12-06T16:00:56.658232+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>„Patru înfrângeri lasă urme, am fost puțin crispați”</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/ut-arad/patru-infrangeri-lasa-urme-am-fost-putin-crispati-2281137/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "„Patru înfrângeri lasă urme, am fost puțin crispați”",
+      "tokens": [
+        "crisp",
+        "infra",
+        "lasa",
+        "patru",
+        "putin",
+        "urme"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20932,
+      "sent_at": "2026-12-06T16:00:56.658232+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Un zgârie-nori emblematic din capitala Arabiei Saudite a fost lovit de o dronă. Turnul Faisaliah are 267 de metri</b>\n📍 HotNews (National)\nhttps://hotnews.ro/un-zgarie-nori-emblematic-din-capitala-arabiei-saudite-a-fost-lovit-de-o-drona-turnul-faisaliah-are-267-de-metri-2423891\n#National",
+      "title": "Un zgârie-nori emblematic din capitala Arabiei Saudite a fost lovit de o dronă. Turnul Faisaliah are 267 de metri",
+      "tokens": [
+        "arabi",
+        "capit",
+        "drona",
+        "emble",
+        "faisa",
+        "lovit",
+        "metri",
+        "nori",
+        "saudi",
+        "turnu",
+        "zgari"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20933,
+      "sent_at": "2026-12-06T16:15:34.346983+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Incendiu la un bloc în construcție din Sectorul 3. Degajări mari de fum</b>\n📍 HotNews (National)\nhttps://hotnews.ro/incendiu-la-un-bloc-in-constructie-din-sectorul-3-degajari-mari-de-fum-2423911\n#National",
+      "title": "Incendiu la un bloc în construcție din Sectorul 3. Degajări mari de fum",
+      "tokens": [
+        "bloc",
+        "const",
+        "degaj",
+        "incen",
+        "secto"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 20934,
+      "sent_at": "2026-12-06T16:25:27.446142+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Un bărbat de 53 de ani a fost găsit mort în Munții Rodnei / Intervenția de recuperare a fost amânată două zile din cauza condițiilor meteo</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/un-barbat-de-53-de-ani-a-fost-gasit-mort-de-salvatori-in-muntii-rodnei-interventia-intr-o-zona-deosebit-de-greu-accesibila-doua-zile-de-amanare-din-cauza-conditiilor-meteo.html\n#National",
+      "title": "Un bărbat de 53 de ani a fost găsit mort în Munții Rodnei / Intervenția de recuperare a fost amânată două zile din cauza condițiilor meteo",
+      "tokens": [
+        "amana",
+        "barba",
+        "cauza",
+        "condi",
+        "gasit",
+        "inter",
+        "meteo",
+        "mort",
+        "munti",
+        "recup",
+        "rodne",
+        "zile"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20935,
+      "sent_at": "2026-12-06T16:30:44.857006+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "📰 <b>Adrian Mihalcea, după ce UTA a întrerupt seria de înfrângeri: „Lucrurile s-ar fi agravat”</b>\n📍 HotNews (National)\nhttps://hotnews.ro/adrian-mihalcea-dupa-ce-uta-a-intrerupt-seria-de-infrangeri-lucrurile-s-ar-fi-agravat-2423922\n#Arad",
+      "title": "Adrian Mihalcea, după ce UTA a întrerupt seria de înfrângeri: „Lucrurile s-ar fi agravat”",
+      "tokens": [
+        "adria",
+        "agrav",
+        "infra",
+        "intre",
+        "lucru",
+        "mihal",
+        "seria"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20936,
+      "sent_at": "2026-12-06T16:35:28.517691+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>O fată de 14 ani a dispărut din Gavojdia. Poliția cere ajutorul populației</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/eveniment/o-fata-de-14-ani-a-disparut-din-gavojdia-politia-cere-ajutorul-populatiei-2401608/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "O fată de 14 ani a dispărut din Gavojdia. Poliția cere ajutorul populației",
+      "tokens": [
+        "ajuto",
+        "cere",
+        "dispa",
+        "fata",
+        "gavoj",
+        "polit",
+        "popul"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20937,
+      "sent_at": "2026-12-06T16:40:37.406605+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>GALERIE FOTO| Sute de copii l-au întâmpinat pe Moș Nicolae, în fața Primăriei</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/galerie-foto-sute-de-copii-l-au-intampinat-pe-mos-nicolae-in-fata-primariei-2281158/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "GALERIE FOTO| Sute de copii l-au întâmpinat pe Moș Nicolae, în fața Primăriei",
+      "tokens": [
+        "copii",
+        "fata",
+        "galer",
+        "intam",
+        "nicol",
+        "prima",
+        "sute"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20938,
+      "sent_at": "2026-12-06T17:00:59.046316+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Alcoolul, „campion” pe drumurile din Arad, în weekend</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/alcoolul-campion-pe-drumurile-din-arad-in-weekend-2281413/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Alcoolul, „campion” pe drumurile din Arad, în weekend",
+      "tokens": [
+        "alcoo",
+        "arad",
+        "campi",
+        "drumu",
+        "weeke"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20939,
+      "sent_at": "2026-12-06T17:00:59.046316+00:00",
+      "sources": [
+        "Adevarul (National)"
+      ],
+      "text": "📰 <b>Anchetă în Timiș, după ce un băiat de 11 ani ar fi fost agresat de cinci adolescenți. Întâlnirea ar fi fost stabilită pe internet</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/stiri-locale/timisoara/ancheta-in-timis-dupa-ce-un-baiat-de-11-ani-ar-fi-2576975.html\n#Timis",
+      "title": "Anchetă în Timiș, după ce un băiat de 11 ani ar fi fost agresat de cinci adolescenți. Întâlnirea ar fi fost stabilită pe internet",
+      "tokens": [
+        "adole",
+        "agres",
+        "anche",
+        "baiat",
+        "cinci",
+        "intal",
+        "inter",
+        "stabi",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20940,
+      "sent_at": "2026-12-06T17:10:36.464652+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Rezultatele extragerilor Loto</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/romania/rezultatele-extragerilor-loto-368-2281425/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Rezultatele extragerilor Loto",
+      "tokens": [
+        "extra",
+        "loto",
+        "rezul"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20941,
+      "sent_at": "2026-12-06T17:20:48.162480+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Apă oprită în localități din Timiș. Programul intervențiilor Aquatim</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/apa-oprita-in-localitati-din-timis-programul-interventiilor-aquatim-3/06/12/2026\n#Timis",
+      "title": "Apă oprită în localități din Timiș. Programul intervențiilor Aquatim",
+      "tokens": [
+        "aquat",
+        "inter",
+        "local",
+        "oprit",
+        "progr",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 20942,
+      "sent_at": "2026-12-06T17:35:27.967813+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Câinii au început să fie folosiți de polițiștii arădeni în lupta împotriva consumului de droguri în școli</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/cainii-au-inceput-sa-fie-folositi-de-politistii-aradeni-in-lupta-impotriva-consumului-de-droguri-in-scoli/\n#Arad",
+      "title": "Câinii au început să fie folosiți de polițiștii arădeni în lupta împotriva consumului de droguri în școli",
+      "tokens": [
+        "arade",
+        "caini",
+        "consu",
+        "drogu",
+        "folos",
+        "impot",
+        "incep",
+        "lupta",
+        "polit",
+        "scoli"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20943,
+      "sent_at": "2026-12-06T17:40:34.867644+00:00",
+      "sources": [
+        "Sursa de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Scene revoltătoare în Timiș! Un copil de 11 ani, chemat la joacă și bătut cu pumnii și picioarele de cinci băieți</b>\n📍 Sursa de Vest (Timiș)\nhttps://www.sursadevest.ro/scene-revoltatoare-in-timis-un-copil-de-11-ani-chemat-la-joaca-si-batut-cu-pumnii-si-picioarele-de-cinci-baieti/\n#Timis",
+      "title": "Scene revoltătoare în Timiș! Un copil de 11 ani, chemat la joacă și bătut cu pumnii și picioarele de cinci băieți",
+      "tokens": [
+        "baiet",
+        "batut",
+        "chema",
+        "cinci",
+        "copil",
+        "joaca",
+        "picio",
+        "pumni",
+        "revol",
+        "scene",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 20944,
+      "sent_at": "2026-12-06T17:50:35.297413+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Timișoara universitară, împreună pentru viitorul tinerilor. Cea de-a V-a ediție a târgului ‘Timișoara – ATU pentru educația ta’ a atras mii de elevi</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/timisoara-universitara-impreuna-pentru-viitorul-tinerilor-cea-de-a-v-a-editie-a-targului-timisoara-atu-pentru-educatia-ta-a-atras-mii-de-elevi/06/12/2026\n#Timis",
+      "title": "Timișoara universitară, împreună pentru viitorul tinerilor. Cea de-a V-a ediție a târgului ‘Timișoara – ATU pentru educația ta’ a atras mii de elevi",
+      "tokens": [
+        "atras",
+        "editi",
+        "educa",
+        "elevi",
+        "impre",
+        "targu",
+        "timis",
+        "tiner",
+        "unive",
+        "viito"
+      ]
+    }
+  ],
+  "update_offset": 276766161
+}
