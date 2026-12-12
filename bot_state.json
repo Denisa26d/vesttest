@@ -1,0 +1,680 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "all",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Banat24 (Timiș/Banat)": {
+      "alerted": false,
+      "fails": 3,
+      "last_error": "HTTPSConnectionPool(host='banat24.ro', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='banat24.ro', port=443) at 0x77e2f7818530>, 'Connection to banat24.ro timed out. (connect timeout=20)'))"
+    },
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 8114,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22234,
+      "sent_at": "2026-12-12T16:30:56.987770+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Tragedie în Alberta. Menținerea orei de vară, criticată după ce doi copii au fost uciși de un autobuz școlar în întunericul dimineții</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/externe/tragedie-in-alberta-mentinerea-orei-de-vara-criticata-dupa-ce-doi-copii-au-fost-ucisi-de-un-autobuz-scolar-in-intunericul-diminetii-4076877\n#National",
+      "title": "Tragedie în Alberta. Menținerea orei de vară, criticată după ce doi copii au fost uciși de un autobuz școlar în întunericul dimineții",
+      "tokens": [
+        "alber",
+        "autob",
+        "copii",
+        "criti",
+        "dimin",
+        "intun",
+        "menti",
+        "orei",
+        "scola",
+        "trage",
+        "ucisi",
+        "vara"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22235,
+      "sent_at": "2026-12-12T16:40:37.680442+00:00",
+      "sources": [
+        "Sursa de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Intervenție contracronometru după un accident grav, în care au fost implicate trei mașini! O victimă este resuscitată chiar la fața locului</b>\n📍 Sursa de Vest (Timiș)\nhttps://www.sursadevest.ro/interventie-contracronometru-dupa-un-accident-grav-in-care-au-fost-implicate-trei-masini-o-victima-este-resuscitata-chiar-la-fata-locului/\n#Timis",
+      "title": "Intervenție contracronometru după un accident grav, în care au fost implicate trei mașini! O victimă este resuscitată chiar la fața locului",
+      "tokens": [
+        "accid",
+        "chiar",
+        "contr",
+        "fata",
+        "grav",
+        "impli",
+        "inter",
+        "locul",
+        "masin",
+        "resus",
+        "trei",
+        "victi"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22236,
+      "sent_at": "2026-12-12T16:40:37.680442+00:00",
+      "sources": [
+        "Antena3 (National)"
+      ],
+      "text": "🚨 <b>Pericolul de noi explozii la fabrica de armament din Baric nu a trecut. Sunt filtre de poliție peste tot, localnicii nu pot merge acasă</b>\n📍 Antena3 (National)\nhttps://www.antena3.ro/externe/pericolul-de-noi-explozii-la-fabrica-de-armament-din-baric-nu-a-trecut-sunt-filtre-de-politie-peste-tot-localnicii-nu-pot-merge-acasa-814724.html\n#National",
+      "title": "Pericolul de noi explozii la fabrica de armament din Baric nu a trecut. Sunt filtre de poliție peste tot, localnicii nu pot merge acasă",
+      "tokens": [
+        "acasa",
+        "armam",
+        "baric",
+        "explo",
+        "fabri",
+        "filtr",
+        "local",
+        "merge",
+        "peric",
+        "polit",
+        "trecu"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Arad24 (Arad)",
+          "https://arad24.net/2026/12/12/doliu-in-presa-aradeana-maestrul-fotografiei-de-presa-marcel-canciu-a-plecat-sa-realizeze-fotoreportaje-in-cer/"
+        ]
+      ],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 22237,
+      "sent_at": "2026-12-12T17:15:39.007754+00:00",
+      "sources": [
+        "Aradon (Arad)",
+        "Arad24 (Arad)"
+      ],
+      "text": "📰 <b>In Memoriam. Fotoreporterul MARCEL CANCIU a plecat în Eternitate</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/in-memoriam-fotoreporterul-marcel-canciu-a-plecat-in-eternitate-2283699/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "In Memoriam. Fotoreporterul MARCEL CANCIU a plecat în Eternitate",
+      "tokens": [
+        "canci",
+        "etern",
+        "fotor",
+        "marce",
+        "memor",
+        "pleca"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 22238,
+      "sent_at": "2026-12-12T17:20:36.742821+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Recital Yeboah, la Arad!</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/stiri-sportive/recital-yeboah-la-arad-2283714/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Recital Yeboah, la Arad!",
+      "tokens": [
+        "arad",
+        "recit",
+        "yeboa"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "hunedoara"
+      ],
+      "message_id": 22239,
+      "sent_at": "2026-12-12T17:25:38.419434+00:00",
+      "sources": [
+        "Mesagerul Hunedorean (Hunedoara)"
+      ],
+      "text": "📰 <b>ANUNŢ ANGAJARE</b>\n📍 Mesagerul Hunedorean (Hunedoara)\nhttps://www.mesagerulhunedorean.ro/anunt-angajare-13/\n#Hunedoara",
+      "title": "ANUNŢ ANGAJARE",
+      "tokens": [
+        "angaj",
+        "anunt"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22240,
+      "sent_at": "2026-12-12T17:35:27.777473+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Ultimul meci din an pentru Politehnica Timișoara. Bănățenii primesc o echipă de play-off, dar fără drept de promovare</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/ultimul-meci-din-an-pentru-politehnica-timisoara-banatenii-primesc-o-echipa-de-play-off-dar-fara-drept-de-promovare/12/12/2026\n#Timis",
+      "title": "Ultimul meci din an pentru Politehnica Timișoara. Bănățenii primesc o echipă de play-off, dar fără drept de promovare",
+      "tokens": [
+        "banat",
+        "drept",
+        "echip",
+        "meci",
+        "play",
+        "polit",
+        "prime",
+        "promo",
+        "timis",
+        "ultim"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22241,
+      "sent_at": "2026-12-12T17:35:27.777473+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Canada se confruntă cu primele controverse legate de schimbarea orei, după ce doi copii au fost uciși de un autobuz școlar în întunericul dimineții</b>\n📍 HotNews (National)\nhttps://hotnews.ro/canada-se-confrunta-cu-primele-controverse-legate-de-schimbarea-orei-dupa-ce-doi-copii-au-fost-ucisi-de-un-autobuz-scolar-in-intunericul-diminetii-2430425\n#National",
+      "title": "Canada se confruntă cu primele controverse legate de schimbarea orei, după ce doi copii au fost uciși de un autobuz școlar în întunericul dimineții",
+      "tokens": [
+        "autob",
+        "canad",
+        "confr",
+        "contr",
+        "copii",
+        "dimin",
+        "intun",
+        "legat",
+        "orei",
+        "prime",
+        "schim",
+        "scola",
+        "ucisi"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Antena3 (National)",
+          "https://www.antena3.ro/actualitate/incendiu-puternic-in-sectorul-1-al-capitalei-10-oameni-au-fost-evacuati-814734.html"
+        ],
+        [
+          "Digi24 (National)",
+          "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22242,
+      "sent_at": "2026-12-12T17:55:31.740551+00:00",
+      "sources": [
+        "Adevarul (National)",
+        "Antena3 (National)",
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate, iar două mașini au fost cuprinse de flăcări</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/stiri-locale/bucuresti/incendiu-puternic-in-sectorul-1-al-capitalei-zece-2578596.html\n#National",
+      "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate, iar două mașini au fost cuprinse de flăcări",
+      "tokens": [
+        "capit",
+        "cupri",
+        "evacu",
+        "flaca",
+        "incen",
+        "masin",
+        "perso",
+        "puter",
+        "secto",
+        "zece"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "caras-severin"
+      ],
+      "message_id": 22243,
+      "sent_at": "2026-12-12T18:00:58.475219+00:00",
+      "sources": [
+        "Reper24 (Caraș-Severin)"
+      ],
+      "text": "📰 <b>Dorinel Munteanu, pus la zid după înfrângerea cu 5-0 cu Metalul Buzău!</b>\n📍 Reper24 (Caraș-Severin)\nhttps://reper24.ro/dorinel-munteanu-pus-la-zid-dupa-infrangerea-cu-5-0-cu-metalul-buzau/\n#CarasSeverin",
+      "title": "Dorinel Munteanu, pus la zid după înfrângerea cu 5-0 cu Metalul Buzău!",
+      "tokens": [
+        "buzau",
+        "dorin",
+        "infra",
+        "metal",
+        "munte"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22244,
+      "sent_at": "2026-12-12T18:05:31.613567+00:00",
+      "sources": [
+        "Antena3 (National)"
+      ],
+      "text": "🚨 <b>Incendiu violent în Sectorul 1. Flăcările au cuprins o construcție, iar locatarii unui imobil vecin au fost evacuați</b>\n📍 Antena3 (National)\nhttps://www.antena3.ro/videos-antena3-cnn/incendiu-violent-in-sectorul-1-flacarile-au-cuprins-o-constructie-iar-locatarii-unui-imobil-vecin-au-fost-evacuati-814735.html\n#National",
+      "title": "Incendiu violent în Sectorul 1. Flăcările au cuprins o construcție, iar locatarii unui imobil vecin au fost evacuați",
+      "tokens": [
+        "const",
+        "cupri",
+        "evacu",
+        "flaca",
+        "imobi",
+        "incen",
+        "locat",
+        "secto",
+        "vecin",
+        "viole"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 22245,
+      "sent_at": "2026-12-12T18:20:35.773226+00:00",
+      "sources": [
+        "Arad24 (Arad)"
+      ],
+      "text": "📰 <b>Oleg Buzatu lansează videoclipul oficial al piesei de sărbători „La mulți ani, Anul Nou!”</b>\n📍 Arad24 (Arad)\nhttps://arad24.net/2026/12/12/oleg-buzatu-lanseaza-videoclipul-oficial-al-piesei-de-sarbatori-la-multi-ani-anul-nou/\n#Arad",
+      "title": "Oleg Buzatu lansează videoclipul oficial al piesei de sărbători „La mulți ani, Anul Nou!”",
+      "tokens": [
+        "buzat",
+        "lanse",
+        "oleg",
+        "piese",
+        "sarba",
+        "video"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 22246,
+      "sent_at": "2026-12-12T18:25:31.576155+00:00",
+      "sources": [
+        "Arad24 (Arad)"
+      ],
+      "text": "📰 <b>Și-a dat demisia? Șeful învățământului arădean a demisionat pentru a rămâne un șef mai mititel</b>\n📍 Arad24 (Arad)\nhttps://arad24.net/2026/12/12/si-a-dat-demisia-seful-invatamantului-aradean-a-demisionat-pentru-a-ramane-un-sef-mai-mititel/\n#Arad",
+      "title": "Și-a dat demisia? Șeful învățământului arădean a demisionat pentru a rămâne un șef mai mititel",
+      "tokens": [
+        "arade",
+        "demis",
+        "invat",
+        "mitit",
+        "raman",
+        "seful"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Antena3 (National)",
+          "https://www.antena3.ro/externe/clipe-de-groaza-in-viena-mai-multi-trecatori-au-fost-atacati-de-un-tanar-de-22-de-ani-agresorul-a-fost-impuscat-mortal-de-politisti-814737.html"
+        ],
+        [
+          "G4Media (National)",
+          "https://www.g4media.ro/un-barbat-a-fost-impuscat-mortal-de-politisti-dupa-ce-a-atacat-mai-multi-trecatori-la-viena.html"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22247,
+      "sent_at": "2026-12-12T18:25:31.576155+00:00",
+      "sources": [
+        "Digi24 (National)",
+        "Antena3 (National)",
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Un tânăr de 22 de ani a fost împuşcat mortal de poliţie, după ce a atacat mai mulţi oameni la Viena</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/externe/un-tanar-de-22-de-ani-a-fost-impuscat-mortal-de-politie-dupa-ce-a-atacat-mai-multi-oameni-la-viena-4076969\n#National",
+      "title": "Un tânăr de 22 de ani a fost împuşcat mortal de poliţie, după ce a atacat mai mulţi oameni la Viena",
+      "tokens": [
+        "ataca",
+        "impus",
+        "morta",
+        "oamen",
+        "polit",
+        "tanar",
+        "viena"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 22248,
+      "sent_at": "2026-12-12T18:25:31.576155+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Ce s-ar întâmpla dacă Pământul s-ar opri brusc din rotație. Oamenii de știință explică de ce consecințele ar fi catastrofale</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/sci-tech/descoperiri/ce-s-ar-intampla-daca-pamantul-s-ar-opri-brusc-din-rotatie-oamenii-de-stiinta-explica-de-ce-consecintele-ar-fi-catastrofale-4076135\n#National",
+      "title": "Ce s-ar întâmpla dacă Pământul s-ar opri brusc din rotație. Oamenii de știință explică de ce consecințele ar fi catastrofale",
+      "tokens": [
+        "brusc",
+        "catas",
+        "conse",
+        "daca",
+        "expli",
+        "intam",
+        "oamen",
+        "opri",
+        "paman",
+        "rotat",
+        "stiin"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22249,
+      "sent_at": "2026-12-12T18:35:28.467610+00:00",
+      "sources": [
+        "Timișoara Știri (Timiș)"
+      ],
+      "text": "📰 <b>Doliu în muzica folk românească: Ducu Bertzi a murit la 71 de ani</b>\n📍 Timișoara Știri (Timiș)\nhttps://www.timisoarastiri.ro/doliu-in-muzica-folk-romaneasca-ducu-bertzi-a-murit-la-71-de-ani/\n#Timis",
+      "title": "Doliu în muzica folk românească: Ducu Bertzi a murit la 71 de ani",
+      "tokens": [
+        "bertz",
+        "doliu",
+        "ducu",
+        "folk",
+        "murit",
+        "muzic",
+        "roman"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "caras-severin"
+      ],
+      "message_id": 22250,
+      "sent_at": "2026-12-12T18:45:45.749609+00:00",
+      "sources": [
+        "Express de Banat (Timiș/Caraș-Severin)"
+      ],
+      "text": "📰 <b>Asociația Uniți Reușim alături de vecinii din Serbia!</b>\n📍 Express de Banat (Timiș/Caraș-Severin)\nhttps://expressdebanat.ro/asociatia-uniti-reusim-alaturi-de-vecinii-din-serbia/\n#CarasSeverin",
+      "title": "Asociația Uniți Reușim alături de vecinii din Serbia!",
+      "tokens": [
+        "alatu",
+        "asoci",
+        "reusi",
+        "serbi",
+        "uniti",
+        "vecin"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22251,
+      "sent_at": "2026-12-12T18:55:29.908820+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Trei zile de doliu în Serbia, după explozia la fabrica de muniție. Cel mai recent bilanț arată 1772 de răniți și 11 morți</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/trei-zile-de-doliu-in-serbia-dupa-explozia-la-fabrica-de-munitie-cel-mai-recent-bilant-arata-1772-de-raniti-si-11-morti/12/12/2026\n#Timis",
+      "title": "Trei zile de doliu în Serbia, după explozia la fabrica de muniție. Cel mai recent bilanț arată 1772 de răniți și 11 morți",
+      "tokens": [
+        "1772",
+        "arata",
+        "bilan",
+        "doliu",
+        "explo",
+        "fabri",
+        "morti",
+        "munit",
+        "ranit",
+        "recen",
+        "serbi",
+        "trei",
+        "zile"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22252,
+      "sent_at": "2026-12-12T19:10:38.723537+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Moșnița Nouă se mobilizează pentru a ajuta familiile afectate de teribila exolozie din Serbia</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/mosnita-noua-se-mobilizeaza-pentru-a-ajuta-familiile-afectate-de-teribila-exolozie-din-serbia/\n#Timis",
+      "title": "Moșnița Nouă se mobilizează pentru a ajuta familiile afectate de teribila exolozie din Serbia",
+      "tokens": [
+        "afect",
+        "ajuta",
+        "exolo",
+        "famil",
+        "mobil",
+        "mosni",
+        "serbi",
+        "terib"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22253,
+      "sent_at": "2026-12-12T19:10:38.723537+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>A murit prof. univ. dr. Anca Munteanu, personalitate a psihologiei din Timișoara</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/a-murit-prof-univ-dr-anca-munteanu-personalitate-a-psihologiei-din-timisoara/\n#Timis",
+      "title": "A murit prof. univ. dr. Anca Munteanu, personalitate a psihologiei din Timișoara",
+      "tokens": [
+        "anca",
+        "munte",
+        "murit",
+        "perso",
+        "prof",
+        "psiho",
+        "timis",
+        "univ"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22254,
+      "sent_at": "2026-12-12T19:15:46.936634+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>37 de ani de la Revoluție. Istoricul polonez Adam Burakowski, invitat la o conferință despre anul 1989, la Timișoara</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/37-de-ani-de-la-revolutie-istoricul-polonez-adam-burakowski-invitat-la-o-conferinta-despre-anul-1989-la-timisoara/\n#Timis",
+      "title": "37 de ani de la Revoluție. Istoricul polonez Adam Burakowski, invitat la o conferință despre anul 1989, la Timișoara",
+      "tokens": [
+        "1989",
+        "adam",
+        "burak",
+        "confe",
+        "invit",
+        "istor",
+        "polon",
+        "revol",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 22255,
+      "sent_at": "2026-12-12T19:15:46.936634+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>EuroMillions/ Jackpotul de 157 de milioane de euro, câștigat în Franța</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/mapamond/euromillions-jackpotul-de-157-de-milioane-de-euro-castigat-in-franta-2283735/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "EuroMillions/ Jackpotul de 157 de milioane de euro, câștigat în Franța",
+      "tokens": [
+        "casti",
+        "euro",
+        "eurom",
+        "frant",
+        "jackp",
+        "milio"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22256,
+      "sent_at": "2026-12-12T19:20:44.927387+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Șapte ansambluri corale, la cea de-a XXI-a ediție a Festivalului „Cântecele Betleemului”, la Timișoara</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/sapte-ansambluri-corale-la-cea-de-a-xxi-a-editie-a-festivalului-cantecele-betleemului-la-timisoara/\n#Timis",
+      "title": "Șapte ansambluri corale, la cea de-a XXI-a ediție a Festivalului „Cântecele Betleemului”, la Timișoara",
+      "tokens": [
+        "ansam",
+        "betle",
+        "cante",
+        "coral",
+        "editi",
+        "festi",
+        "sapte",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22257,
+      "sent_at": "2026-12-12T19:20:44.927387+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Comunitatea UVT, solidară cu drama din Serbia</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/comunitatea-uvt-solidara-cu-drama-din-serbia/\n#Timis",
+      "title": "Comunitatea UVT, solidară cu drama din Serbia",
+      "tokens": [
+        "comun",
+        "drama",
+        "serbi",
+        "solid"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22258,
+      "sent_at": "2026-12-12T19:20:44.927387+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Fabrica de explozibili de lângă Belgrad, distrusă de două ori în istoria sa. Prva Iskra a fost bombardată de NATO în 1999, reconstruită și lovită acum de o nouă catastrofă</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/fabrica-de-explozibili-de-langa-belgrad-distrusa-de-doua-ori-in-istoria-sa-prva-iskra-a-fost-bombardata-de-nato-in-1999-reconstruita-si-lovita-acum-de-o-noua-catastrofa/\n#Timis",
+      "title": "Fabrica de explozibili de lângă Belgrad, distrusă de două ori în istoria sa. Prva Iskra a fost bombardată de NATO în 1999, reconstruită și lovită acum de o nouă catastrofă",
+      "tokens": [
+        "1999",
+        "belgr",
+        "bomba",
+        "catas",
+        "distr",
+        "explo",
+        "fabri",
+        "iskra",
+        "istor",
+        "lovit",
+        "nato",
+        "prva",
+        "recon"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 22259,
+      "sent_at": "2026-12-12T19:20:44.927387+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Accident rutier pe DN 68A, între Făget și Lugoj. Un tânăr de 25 de ani a ajuns la spital</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/accident-rutier-pe-dn-68a-intre-faget-si-lugoj-un-tanar-de-25-de-ani-a-ajuns-la-spital/\n#Timis",
+      "title": "Accident rutier pe DN 68A, între Făget și Lugoj. Un tânăr de 25 de ani a ajuns la spital",
+      "tokens": [
+        "accid",
+        "ajuns",
+        "faget",
+        "lugoj",
+        "rutie",
+        "spita",
+        "tanar"
+      ]
+    }
+  ],
+  "update_offset": 276766161
+}
