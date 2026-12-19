@@ -1,0 +1,697 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "all",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 10036,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23651,
+      "sent_at": "2026-12-19T08:50:55.641202+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Centrul comunitar de la Giroc s-a scumpit. CJ Timiș estimează investiția la peste 113 milioane de lei</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/stirile-judetului-timis/centrul-comunitar-de-la-giroc-s-a-scumpit-cj-timis-estimeaza-investitia-la-peste-113-milioane-de-lei-2409093/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Centrul comunitar de la Giroc s-a scumpit. CJ Timiș estimează investiția la peste 113 milioane de lei",
+      "tokens": [
+        "centr",
+        "comun",
+        "estim",
+        "giroc",
+        "inves",
+        "milio",
+        "scump",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23652,
+      "sent_at": "2026-12-19T08:50:55.641202+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Incendiul de pe nava GMA SULTAN din zona Sulina, izbucnit în urma unui atac cu drone, a fost stins. Membrii echipajului au rămas la bord</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/romania/incendiul-de-pe-nava-gma-sultan-din-zona-sulina-izbucnit-in-urma-unui-atac-cu-drone-a-fost-stins-membrii-echipajului-au-ramas-la-bord-2286588/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Incendiul de pe nava GMA SULTAN din zona Sulina, izbucnit în urma unui atac cu drone, a fost stins. Membrii echipajului au rămas la bord",
+      "tokens": [
+        "atac",
+        "bord",
+        "drone",
+        "echip",
+        "incen",
+        "izbuc",
+        "membr",
+        "nava",
+        "ramas",
+        "stins",
+        "sulin",
+        "sulta",
+        "zona"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23653,
+      "sent_at": "2026-12-19T09:01:06.090724+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Nicușor Dan participă la întâlnirea MAI pe tema situației din Marea Neagră</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/romania/nicusor-dan-participa-la-intalnirea-mai-pe-tema-situatiei-din-marea-neagra-2286606/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Nicușor Dan participă la întâlnirea MAI pe tema situației din Marea Neagră",
+      "tokens": [
+        "intal",
+        "marea",
+        "neagr",
+        "nicus",
+        "parti",
+        "situa",
+        "tema"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "caras-severin"
+      ],
+      "message_id": 23654,
+      "sent_at": "2026-12-19T09:01:06.090724+00:00",
+      "sources": [
+        "Reper24 (Caraș-Severin)"
+      ],
+      "text": "📰 <b>Peste 300 de locuri de muncă în 9 țări europene, prin rețeaua EURES</b>\n📍 Reper24 (Caraș-Severin)\nhttps://reper24.ro/peste-300-de-locuri-de-munca-in-9-tari-europene-prin-reteaua-eures/\n#CarasSeverin",
+      "title": "Peste 300 de locuri de muncă în 9 țări europene, prin rețeaua EURES",
+      "tokens": [
+        "eures",
+        "europ",
+        "locur",
+        "munca",
+        "prin",
+        "retea",
+        "tari"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23655,
+      "sent_at": "2026-12-19T09:05:49.742982+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Sală de sport modernă, de 8,7 milioane de lei, la Liceul Auto. Aproape jumătate din bani vin din fonduri europene</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/stirile-judetului-timis/sala-de-sport-moderna-de-87-milioane-de-lei-la-liceul-auto-aproape-jumatate-din-bani-vin-din-fonduri-europene-2409102/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Sală de sport modernă, de 8,7 milioane de lei, la Liceul Auto. Aproape jumătate din bani vin din fonduri europene",
+      "tokens": [
+        "aproa",
+        "auto",
+        "bani",
+        "europ",
+        "fondu",
+        "jumat",
+        "liceu",
+        "milio",
+        "moder",
+        "sala",
+        "sport"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23656,
+      "sent_at": "2026-12-19T09:10:47.559509+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Zilele în care nu se fac nunți în 2027 și 2028</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/zilele-in-care-nu-se-fac-nunti-in-2027-si-2028-2286621/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Zilele în care nu se fac nunți în 2027 și 2028",
+      "tokens": [
+        "2027",
+        "2028",
+        "nunti",
+        "zilel"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23657,
+      "sent_at": "2026-12-19T09:25:35.246348+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Un avion Air France a aterizat de urgență după ce pilotul a activat sistemul de stingere a incendiilor</b>\n📍 HotNews (National)\nhttps://hotnews.ro/un-avion-air-france-a-aterizat-de-urgenta-dupa-ce-pilotul-a-activat-sistemul-de-stingere-a-incendiilor-2437045\n#National",
+      "title": "Un avion Air France a aterizat de urgență după ce pilotul a activat sistemul de stingere a incendiilor",
+      "tokens": [
+        "activ",
+        "ateri",
+        "avion",
+        "franc",
+        "incen",
+        "pilot",
+        "siste",
+        "sting",
+        "urgen"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23658,
+      "sent_at": "2026-12-19T09:30:56.308497+00:00",
+      "sources": [
+        "Adevarul (National)"
+      ],
+      "text": "🚨 <b>Inteligența artificială se pregătește pentru un an exploziv. Ce schimbări anticipează cofondatorul Anthropic și cum a reacționat Elon Musk</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/economie/inteligenta-artificiala-se-pregateste-pentru-un-an-2580388.html\n#National",
+      "title": "Inteligența artificială se pregătește pentru un an exploziv. Ce schimbări anticipează cofondatorul Anthropic și cum a reacționat Elon Musk",
+      "tokens": [
+        "anthr",
+        "antic",
+        "artif",
+        "cofon",
+        "elon",
+        "explo",
+        "intel",
+        "musk",
+        "prega",
+        "react",
+        "schim"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23659,
+      "sent_at": "2026-12-19T09:45:40.548329+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>„Grinch nu a furat Crăciunul”. Patinoarul, roata și mașinuțele de la Târgul de Crăciun din Timișoara, închise de ANPC, s-au redeschis</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/stirile-judetului-timis/grinch-nu-a-furat-craciunul-patinoarul-roata-si-masinutele-de-la-targul-de-craciun-din-timisoara-inchise-de-anpc-s-au-redeschis-2409114/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "„Grinch nu a furat Crăciunul”. Patinoarul, roata și mașinuțele de la Târgul de Crăciun din Timișoara, închise de ANPC, s-au redeschis",
+      "tokens": [
+        "anpc",
+        "craci",
+        "furat",
+        "grinc",
+        "inchi",
+        "masin",
+        "patin",
+        "redes",
+        "roata",
+        "targu",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23660,
+      "sent_at": "2026-12-19T09:45:40.548329+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Primăvară în plină iarnă: 15 grade în judeţul Arad!</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/primavara-in-plina-iarna-15-grade-in-judetul-arad-2286636/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Primăvară în plină iarnă: 15 grade în judeţul Arad!",
+      "tokens": [
+        "arad",
+        "grade",
+        "iarna",
+        "judet",
+        "plina",
+        "prima"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23661,
+      "sent_at": "2026-12-19T09:50:55.844439+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Luigi Mangione, condamnat la peste 35 de ani de închisoare pentru uciderea directorului UnitedHealthcare</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/mapamond/luigi-mangione-condamnat-la-peste-35-de-ani-de-inchisoare-pentru-uciderea-directorului-unitedhealthcare-2409117/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Luigi Mangione, condamnat la peste 35 de ani de închisoare pentru uciderea directorului UnitedHealthcare",
+      "tokens": [
+        "conda",
+        "direc",
+        "inchi",
+        "luigi",
+        "mangi",
+        "ucide",
+        "unite"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23662,
+      "sent_at": "2026-12-19T09:55:33.966980+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Scandal privind carnea de porc în China. Totul a pornit de la o investigație de presă, care apoi a fost ștearsă</b>\n📍 HotNews (National)\nhttps://hotnews.ro/scandal-privind-carnea-de-porc-in-china-totul-a-pornit-de-la-o-investigatie-de-presa-care-apoi-a-fost-stearsa-2437061\n#National",
+      "title": "Scandal privind carnea de porc în China. Totul a pornit de la o investigație de presă, care apoi a fost ștearsă",
+      "tokens": [
+        "apoi",
+        "carne",
+        "china",
+        "inves",
+        "porc",
+        "porni",
+        "presa",
+        "privi",
+        "scand",
+        "stear",
+        "totul"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "hunedoara"
+      ],
+      "message_id": 23663,
+      "sent_at": "2026-12-19T10:01:04.511874+00:00",
+      "sources": [
+        "Servus Press (Hunedoara)"
+      ],
+      "text": "📰 <b>Muzeul Mineritului din Petroșani, locul în care descoperi istoria Văii Jiului. Poveștile minerilor, dincolo de manualele de istorie</b>\n📍 Servus Press (Hunedoara)\nhttps://servuspress.ro/muzeul-mineritului-din-petrosani-locul-in-care-descoperi-istoria-vaii-jiului-povestile-minerilor-dincolo-de-manualele-de-istorie_353898.html\n#Hunedoara",
+      "title": "Muzeul Mineritului din Petroșani, locul în care descoperi istoria Văii Jiului. Poveștile minerilor, dincolo de manualele de istorie",
+      "tokens": [
+        "desco",
+        "dinco",
+        "istor",
+        "jiulu",
+        "locul",
+        "manua",
+        "miner",
+        "muzeu",
+        "petro",
+        "poves",
+        "vaii"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23664,
+      "sent_at": "2026-12-19T10:05:33.775774+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Vin investitori pe noua centură a Aradului</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/vin-investitori-pe-noua-centura-a-aradului-2286654/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Vin investitori pe noua centură a Aradului",
+      "tokens": [
+        "aradu",
+        "centu",
+        "inves"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23665,
+      "sent_at": "2026-12-19T10:10:42.777398+00:00",
+      "sources": [
+        "Sursa de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Primarul care vrea să elimine taxe, într-o perioadă în care alții le majorează! Anunțul lui Claudiu Mihălceanu, edilul comunei Giarmata</b>\n📍 Sursa de Vest (Timiș)\nhttps://www.sursadevest.ro/primarul-care-vrea-sa-elimine-taxe-intr-o-perioada-in-care-altii-le-majoreaza-anuntul-lui-claudiu-mihalceanu-edilul-comunei-giarmata/\n#Timis",
+      "title": "Primarul care vrea să elimine taxe, într-o perioadă în care alții le majorează! Anunțul lui Claudiu Mihălceanu, edilul comunei Giarmata",
+      "tokens": [
+        "altii",
+        "anunt",
+        "claud",
+        "comun",
+        "edilu",
+        "elimi",
+        "giarm",
+        "major",
+        "mihal",
+        "perio",
+        "prima",
+        "taxe"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23666,
+      "sent_at": "2026-12-19T10:15:42.249720+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Dorian Curcanu: Mașinile pe benzină și motorină au încă un viitor în Europa</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/dorian-curcanu-masinile-pe-benzina-si-motorina-au-inca-un-viitor-in-europa-2286669/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Dorian Curcanu: Mașinile pe benzină și motorină au încă un viitor în Europa",
+      "tokens": [
+        "benzi",
+        "curca",
+        "doria",
+        "europ",
+        "masin",
+        "motor",
+        "viito"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23667,
+      "sent_at": "2026-12-19T10:20:42.472184+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Manifestații împotriva costului ridicat al vieții în Franța: 70.000 de polițiști și jandarmi mobilizați pentru evitarea violențelor</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/externe/manifestatii-impotriva-costului-ridicat-al-vietii-in-franta-70-000-de-politisti-si-jandarmi-mobilizati-pentru-evitarea-violentelor-4087483\n#National",
+      "title": "Manifestații împotriva costului ridicat al vieții în Franța: 70.000 de polițiști și jandarmi mobilizați pentru evitarea violențelor",
+      "tokens": [
+        "costu",
+        "evita",
+        "frant",
+        "impot",
+        "janda",
+        "manif",
+        "mobil",
+        "polit",
+        "ridic",
+        "vieti",
+        "viole"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "caras-severin"
+      ],
+      "message_id": 23668,
+      "sent_at": "2026-12-19T10:30:56.503578+00:00",
+      "sources": [
+        "Reper24 (Caraș-Severin)"
+      ],
+      "text": "📰 <b>Solstițiul de iarnă sau începutul iernii astronomice</b>\n📍 Reper24 (Caraș-Severin)\nhttps://reper24.ro/solstitiul-de-iarna-sau-inceputul-iernii-astronomice/\n#CarasSeverin",
+      "title": "Solstițiul de iarnă sau începutul iernii astronomice",
+      "tokens": [
+        "astro",
+        "iarna",
+        "ierni",
+        "incep",
+        "solst"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23669,
+      "sent_at": "2026-12-19T10:35:32.574439+00:00",
+      "sources": [
+        "Sursa de Vest (Timiș)"
+      ],
+      "text": "📰 <b>VIDEO: Moș Crăciun a schimbat sania cu un transportor blindat COBRA II! Surpriză de proporții pentru copiii militarilor din Timișoara</b>\n📍 Sursa de Vest (Timiș)\nhttps://www.sursadevest.ro/video-mos-craciun-a-schimbat-sania-cu-un-transportor-blindat-cobra-ii-surpriza-de-proportii-pentru-copiii-militarilor-din-timisoara/\n#Timis",
+      "title": "VIDEO: Moș Crăciun a schimbat sania cu un transportor blindat COBRA II! Surpriză de proporții pentru copiii militarilor din Timișoara",
+      "tokens": [
+        "blind",
+        "cobra",
+        "copii",
+        "craci",
+        "milit",
+        "propo",
+        "sania",
+        "schim",
+        "surpr",
+        "timis",
+        "trans"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23670,
+      "sent_at": "2026-12-19T10:45:43.140671+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>La 3 luni de la inaugurare, în sfârșit își face și Primăria Timișoara partea ei de treabă. La Baza Costica Rădulescu va curge apă caldă la dușuri și se vor încălzi vestiarele pentru sportivi</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/la-3-luni-de-la-inaugurare-in-sfarsit-isi-face-si-primaria-timisoara-partea-ei-de-treaba-la-baza-costica-radulescu-va-curge-apa-calda-la-dusuri-si-se-vor-incalzi-vestiarele-pentru-sportivi/19/12/2026\n#Timis",
+      "title": "La 3 luni de la inaugurare, în sfârșit își face și Primăria Timișoara partea ei de treabă. La Baza Costica Rădulescu va curge apă caldă la dușuri și se vor încălzi vestiarele pentru sportivi",
+      "tokens": [
+        "baza",
+        "calda",
+        "costi",
+        "curge",
+        "dusur",
+        "inaug",
+        "incal",
+        "luni",
+        "parte",
+        "prima",
+        "radul",
+        "sfars",
+        "sport",
+        "timis",
+        "treab",
+        "vesti"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23671,
+      "sent_at": "2026-12-19T10:55:35.395193+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>O femeie din Galați, în arest preventiv după ce și-a înjunghiat iubitul în piept</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/actualitate/evenimente/o-femeie-din-galati-in-arest-preventiv-dupa-ce-si-a-injunghiat-iubitul-in-piept-4087531\n#National",
+      "title": "O femeie din Galați, în arest preventiv după ce și-a înjunghiat iubitul în piept",
+      "tokens": [
+        "arest",
+        "femei",
+        "galat",
+        "injun",
+        "iubit",
+        "piept",
+        "preve"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23672,
+      "sent_at": "2026-12-19T11:05:35.503634+00:00",
+      "sources": [
+        "Sursa de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Aquatim anunță programul cu publicul, în perioada sărbătorilor de iarnă</b>\n📍 Sursa de Vest (Timiș)\nhttps://www.sursadevest.ro/aquatim-anunta-programul-cu-publicul-in-perioada-sarbatorilor-de-iarna/\n#Timis",
+      "title": "Aquatim anunță programul cu publicul, în perioada sărbătorilor de iarnă",
+      "tokens": [
+        "anunt",
+        "aquat",
+        "iarna",
+        "perio",
+        "progr",
+        "publi",
+        "sarba"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23673,
+      "sent_at": "2026-12-19T11:05:35.503634+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Nicușor Dan: Dronele care au lovit ieri navele comerciale sunt rusești. Dovadă este traiectoria lor</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/romania/nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-este-traiectoria-lor-2286678/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Nicușor Dan: Dronele care au lovit ieri navele comerciale sunt rusești. Dovadă este traiectoria lor",
+      "tokens": [
+        "comer",
+        "dovad",
+        "drone",
+        "lovit",
+        "navel",
+        "nicus",
+        "ruses",
+        "traie"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23674,
+      "sent_at": "2026-12-19T11:20:41.801717+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Ședință de îndată pentru canalizarea din Șicula</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/sedinta-de-indata-pentru-canalizarea-din-sicula-2286696/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Ședință de îndată pentru canalizarea din Șicula",
+      "tokens": [
+        "canal",
+        "indat",
+        "sedin",
+        "sicul"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23675,
+      "sent_at": "2026-12-19T11:25:35.699672+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>20 de ani de UE și investiții uriașe pentru Arad cu fonduri nerambursabile</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/20-de-ani-de-ue-si-investitii-uriase-pentru-arad-cu-fonduri-nerambursabile-2286705/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "20 de ani de UE și investiții uriașe pentru Arad cu fonduri nerambursabile",
+      "tokens": [
+        "arad",
+        "fondu",
+        "inves",
+        "neram",
+        "urias"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 23676,
+      "sent_at": "2026-12-19T11:40:40.599286+00:00",
+      "sources": [
+        "Adevarul (National)"
+      ],
+      "text": "🚨 <b>Alertă în Franța după un incendiu la o fabrică din industria aerospațială. Patru persoane au fost rănite</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/stiri-externe/europa/alerta-in-franta-dupa-un-incendiu-la-o-fabrica-din-2580410.html\n#National",
+      "title": "Alertă în Franța după un incendiu la o fabrică din industria aerospațială. Patru persoane au fost rănite",
+      "tokens": [
+        "aeros",
+        "alert",
+        "fabri",
+        "frant",
+        "incen",
+        "indus",
+        "patru",
+        "perso",
+        "ranit"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 23677,
+      "sent_at": "2026-12-19T11:45:42.231796+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Peste 800 de locuri suplimentare la Rezidențiat. Repartizarea are loc luni, dar numai pentru Medicină Generală</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/romania/peste-800-de-locuri-suplimentare-la-rezidentiat-repartizarea-are-loc-luni-dar-numai-pentru-medicina-generala-2409144/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Peste 800 de locuri suplimentare la Rezidențiat. Repartizarea are loc luni, dar numai pentru Medicină Generală",
+      "tokens": [
+        "gener",
+        "locur",
+        "luni",
+        "medic",
+        "numai",
+        "repar",
+        "rezid",
+        "supli"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 23678,
+      "sent_at": "2026-12-19T11:45:42.231796+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Poliţişti în „misiune specială” la Pecica</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/politisti-in-misiune-speciala-la-pecica-2286717/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Poliţişti în „misiune specială” la Pecica",
+      "tokens": [
+        "misiu",
+        "pecic",
+        "polit",
+        "speci"
+      ]
+    }
+  ],
+  "update_offset": 276766161
+}
