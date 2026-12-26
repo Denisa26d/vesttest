@@ -1,0 +1,427 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "both",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 12177,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 24867,
+      "sent_at": "2026-12-26T19:35:37.850679+00:00",
+      "sources": [
+        "Ziua de Vest (Timiș)"
+      ],
+      "text": "📰 <b>Prof. dr. Cristian Vlădescu, fost cadru didactic la UMF Timișoara, la conducerea INMSS București</b>\n📍 Ziua de Vest (Timiș)\nhttps://www.ziuadevest.ro/prof-dr-cristian-vladescu-fost-cadru-didactic-la-umf-timisoara-la-conducerea-inmss-bucuresti/\n#Timis",
+      "title": "Prof. dr. Cristian Vlădescu, fost cadru didactic la UMF Timișoara, la conducerea INMSS București",
+      "tokens": [
+        "bucur",
+        "cadru",
+        "condu",
+        "crist",
+        "didac",
+        "inmss",
+        "prof",
+        "timis",
+        "vlade"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 24868,
+      "sent_at": "2026-12-26T19:35:37.850679+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Armata sârbă a doborât o dronă în zona roșie din jurul fabricii „Prva Iskra” din Barič,  locul unde pe 12 decembrie s-a produs o explozie devastatoare</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/armata-sarba-a-doborat-o-drona-in-zona-rosie-din-jurul-fabricii-prva-iskra-din-baric-locul-unde-pe-12-decembrie-s-a-produs-o-explozie-devastatoare.html\n#National",
+      "title": "Armata sârbă a doborât o dronă în zona roșie din jurul fabricii „Prva Iskra” din Barič,  locul unde pe 12 decembrie s-a produs o explozie devastatoare",
+      "tokens": [
+        "armat",
+        "baric",
+        "decem",
+        "devas",
+        "dobor",
+        "drona",
+        "explo",
+        "fabri",
+        "iskra",
+        "jurul",
+        "locul",
+        "produ",
+        "prva",
+        "rosie",
+        "sarba",
+        "zona"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "HotNews (National)",
+          "https://hotnews.ro/drumul-national-spre-slanic-moldova-s-a-surpat-pe-o-portiune-de-12-metri-circulatia-a-fost-restrictionata-2442793"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 24869,
+      "sent_at": "2026-12-26T19:40:46.130327+00:00",
+      "sources": [
+        "G4Media (National)",
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>O porţiune din terasamentul drumului naţional 12B s-a surpat, pe raza localităţii Slănic Moldova / Circulaţia pietonală şi un sens de mers, afectate</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/o-portiune-din-terasamentul-drumului-national-12b-s-a-surpat-pe-raza-localitatii-slanic-moldova-circulatia-pietonala-si-un-sens-de-mers-afectate.html\n#National",
+      "title": "O porţiune din terasamentul drumului naţional 12B s-a surpat, pe raza localităţii Slănic Moldova / Circulaţia pietonală şi un sens de mers, afectate",
+      "tokens": [
+        "afect",
+        "circu",
+        "drumu",
+        "local",
+        "mers",
+        "moldo",
+        "natio",
+        "pieto",
+        "porti",
+        "raza",
+        "sens",
+        "slani",
+        "surpa",
+        "teras"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Digi24 (National)",
+          "https://www.digi24.ro/stiri/externe/ue/o-noua-drona-ruseasca-a-intrat-in-spatiul-aerian-al-poloniei-unde-s-ar-fi-prabusit-4095791"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 24870,
+      "sent_at": "2026-12-26T20:10:51.921290+00:00",
+      "sources": [
+        "G4Media (National)",
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>O dronă rusească a încălcat spațiul aerian al Poloniei și s-ar fi prăbușit în sud-estul țării / O echipă de căutare a fost trimisă să localizeze vehicul aerian fără pilot</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/o-drona-ruseasca-a-incalcat-spatiul-aerian-al-poloniei-si-s-ar-fi-prabusit-in-sud-estul-tarii-o-echipa-de-cautare-a-fost-trimisa-sa-localizeze-vehicul-aerian-fara-pilot.html\n#National",
+      "title": "O dronă rusească a încălcat spațiul aerian al Poloniei și s-ar fi prăbușit în sud-estul țării / O echipă de căutare a fost trimisă să localizeze vehicul aerian fără pilot",
+      "tokens": [
+        "aeria",
+        "cauta",
+        "drona",
+        "echip",
+        "estul",
+        "incal",
+        "local",
+        "pilot",
+        "polon",
+        "prabu",
+        "rusea",
+        "spati",
+        "tarii",
+        "trimi",
+        "vehic"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 24871,
+      "sent_at": "2026-12-26T21:40:49.904926+00:00",
+      "sources": [
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Surpare pe un drum național din Bacău. O bandă de circulație a fost afectată, iar traficul se desfășoară alternativ</b>\n📍 Digi24 (National)\nhttps://www.digi24.ro/stiri/actualitate/evenimente/surpare-pe-un-drum-national-din-bacau-o-banda-de-circulatie-a-fost-afectata-iar-traficul-se-desfasoara-alternativ-4095795\n#National",
+      "title": "Surpare pe un drum național din Bacău. O bandă de circulație a fost afectată, iar traficul se desfășoară alternativ",
+      "tokens": [
+        "afect",
+        "alter",
+        "bacau",
+        "banda",
+        "circu",
+        "desfa",
+        "drum",
+        "natio",
+        "surpa",
+        "trafi"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 24872,
+      "sent_at": "2026-12-26T21:55:46.927952+00:00",
+      "sources": [
+        "Antena3 (National)"
+      ],
+      "text": "🚨 <b>Explozia producției de diamante de laborator din China pune în pericol industria mondială a pietrelor prețioase</b>\n📍 Antena3 (National)\nhttps://www.antena3.ro/externe/explozia-productiei-de-diamante-de-laborator-din-china-pune-in-pericol-industria-mondiala-a-pietrelor-pretioase-816195.html\n#National",
+      "title": "Explozia producției de diamante de laborator din China pune în pericol industria mondială a pietrelor prețioase",
+      "tokens": [
+        "china",
+        "diama",
+        "explo",
+        "indus",
+        "labor",
+        "mondi",
+        "peric",
+        "pietr",
+        "preti",
+        "produ",
+        "pune"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24873,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Un șofer băut a intrat cu mașina într-o clădire, apoi într-un stâlp, pe strada Cetății din Arad</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/un-sofer-baut-a-intrat-cu-masina-intr-o-cladire-apoi-intr-un-stalp-pe-strada-cetatii-din-arad/\n#Arad",
+      "title": "Un șofer băut a intrat cu mașina într-o clădire, apoi într-un stâlp, pe strada Cetății din Arad",
+      "tokens": [
+        "apoi",
+        "arad",
+        "baut",
+        "cetat",
+        "cladi",
+        "intra",
+        "masin",
+        "sofer",
+        "stalp",
+        "strad"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24874,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Un bărbat de 37 de ani din Curtici, prins fără permis la volan în Arad</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/un-barbat-de-37-de-ani-din-curtici-prins-fara-permis-la-volan-in-arad/\n#Arad",
+      "title": "Un bărbat de 37 de ani din Curtici, prins fără permis la volan în Arad",
+      "tokens": [
+        "arad",
+        "barba",
+        "curti",
+        "permi",
+        "prins",
+        "volan"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24875,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Un microbuz a lovit o mașină la Petriș, după ce șoferul ar fi frânat brusc pentru a evita un control al poliției</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/un-microbuz-a-lovit-o-masina-la-petris-dupa-ce-soferul-ar-fi-franat-brusc-pentru-a-evita-un-control-al-politiei/\n#Arad",
+      "title": "Un microbuz a lovit o mașină la Petriș, după ce șoferul ar fi frânat brusc pentru a evita un control al poliției",
+      "tokens": [
+        "brusc",
+        "contr",
+        "evita",
+        "frana",
+        "lovit",
+        "masin",
+        "micro",
+        "petri",
+        "polit",
+        "sofer"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24876,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Șofer din Vladimirescu, prins la volan cu 0,60 mg/l alcool în aerul expirat în Ajunul Crăciunului</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/sofer-din-vladimirescu-prins-la-volan-cu-060-mg-l-alcool-in-aerul-expirat-in-ajunul-craciunului/\n#Arad",
+      "title": "Șofer din Vladimirescu, prins la volan cu 0,60 mg/l alcool în aerul expirat în Ajunul Crăciunului",
+      "tokens": [
+        "aerul",
+        "ajunu",
+        "alcoo",
+        "craci",
+        "expir",
+        "prins",
+        "sofer",
+        "vladi",
+        "volan"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24877,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Un arădean ar fi provocat scandal la locuința fostei soții, în ziua de Crăciun</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/un-aradean-ar-fi-provocat-scandal-la-locuinta-fostei-sotii-in-ziua-de-craciun/\n#Arad",
+      "title": "Un arădean ar fi provocat scandal la locuința fostei soții, în ziua de Crăciun",
+      "tokens": [
+        "arade",
+        "craci",
+        "foste",
+        "locui",
+        "provo",
+        "scand",
+        "sotii",
+        "ziua"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24878,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>O femeie ar fi fost lovită de fostul partener în fața unui magazin din Pecica, în Ajunul Crăciunului</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/o-femeie-ar-fi-fost-lovita-de-fostul-partener-in-fata-unui-magazin-din-pecica-in-ajunul-craciunului/\n#Arad",
+      "title": "O femeie ar fi fost lovită de fostul partener în fața unui magazin din Pecica, în Ajunul Crăciunului",
+      "tokens": [
+        "ajunu",
+        "craci",
+        "fata",
+        "femei",
+        "fostu",
+        "lovit",
+        "magaz",
+        "parte",
+        "pecic"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24879,
+      "sent_at": "2026-12-26T22:01:07.974424+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>Un bărbat din Mailat va fi monitorizat electronic după ce și-ar fi agresat soția în Ajunul Crăciunului</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/un-barbat-din-mailat-va-fi-monitorizat-electronic-dupa-ce-si-ar-fi-agresat-sotia-in-ajunul-craciunului/\n#Arad",
+      "title": "Un bărbat din Mailat va fi monitorizat electronic după ce și-ar fi agresat soția în Ajunul Crăciunului",
+      "tokens": [
+        "agres",
+        "ajunu",
+        "barba",
+        "craci",
+        "elect",
+        "maila",
+        "monit",
+        "sotia"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 24880,
+      "sent_at": "2026-12-26T22:10:49.592132+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Ce facem astăzi, 27 decembrie 2026, în Timișoara?</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/azi-in-timisoara/ce-facem-astazi-27-decembrie-2026-in-timisoara-2410608/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Ce facem astăzi, 27 decembrie 2026, în Timișoara?",
+      "tokens": [
+        "2026",
+        "decem",
+        "facem",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 24881,
+      "sent_at": "2026-12-26T22:10:49.592132+00:00",
+      "sources": [
+        "Glasul Aradului (Arad)"
+      ],
+      "text": "📰 <b>A fugit cu mașina, apoi pe jos, pe străzile Aradului. Un bărbat de 30 de ani a fost reținut</b>\n📍 Glasul Aradului (Arad)\nhttps://www.glsa.ro/a-fugit-cu-masina-apoi-pe-jos-pe-strazile-aradului-un-barbat-de-30-de-ani-a-fost-retinut/\n#Arad",
+      "title": "A fugit cu mașina, apoi pe jos, pe străzile Aradului. Un bărbat de 30 de ani a fost reținut",
+      "tokens": [
+        "apoi",
+        "aradu",
+        "barba",
+        "fugit",
+        "masin",
+        "retin",
+        "straz"
+      ]
+    }
+  ],
+  "update_offset": 276766168
+}
