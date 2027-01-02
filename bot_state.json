@@ -1,0 +1,990 @@
+{
+  "baselined_feeds": [
+    "Tion.ro (Timiș)",
+    "Opinia Timișoarei (Timiș)",
+    "Ziua de Vest (Timiș)",
+    "Express de Banat (Timiș/Caraș-Severin)",
+    "Renașterea Bănățeană (Timiș)",
+    "Banat24 (Timiș/Banat)",
+    "PressAlert (Timiș)",
+    "Timișoara Știri (Timiș)",
+    "Sursa de Vest (Timiș)",
+    "Tribuna TM (Timiș)",
+    "Servus Press (Hunedoara)",
+    "Stiri din Hunedoara (Hunedoara)",
+    "Mesagerul Hunedorean (Hunedoara)",
+    "Aradon (Arad)",
+    "Arad24 (Arad)",
+    "Glasul Aradului (Arad)",
+    "Știrile CS (Caraș-Severin)",
+    "Reper24 (Caraș-Severin)",
+    "Antena3 (National)",
+    "Digi24 (National)",
+    "G4Media (National)",
+    "HotNews (National)",
+    "Adevarul (National)"
+  ],
+  "county_modes": {
+    "arad": "all",
+    "caras-severin": "both",
+    "hunedoara": "all",
+    "national": "both",
+    "timis": "all"
+  },
+  "feed_health": {
+    "Banat24 (Timiș/Banat)": {
+      "alerted": false,
+      "fails": 1,
+      "last_error": "HTTPSConnectionPool(host='banat24.ro', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='banat24.ro', port=443) at 0x7ff5a31d5d30>, 'Connection to banat24.ro timed out. (connect timeout=20)'))"
+    },
+    "Renașterea Bănățeană (Timiș)": {
+      "alerted": true,
+      "fails": 14137,
+      "last_error": "403 Client Error: Forbidden for url: https://renasterea.ro/feed"
+    }
+  },
+  "recent_stories": [
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25848,
+      "sent_at": "2027-01-02T14:40:42.123159+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Deta: licitație de peste 15 milioane de lei pentru amenajarea Parcului Anton Kratzer. Ofertele se depun până pe 29 ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/deta-licitatie-de-peste-15-milioane-de-lei-pentru-amenajarea-parcului-anton-kratzer-ofertele-se-depun-pana-pe-29-ianuarie/\n#Timis",
+      "title": "Deta: licitație de peste 15 milioane de lei pentru amenajarea Parcului Anton Kratzer. Ofertele se depun până pe 29 ianuarie",
+      "tokens": [
+        "amena",
+        "anton",
+        "depun",
+        "deta",
+        "ianua",
+        "kratz",
+        "licit",
+        "milio",
+        "ofert",
+        "pana",
+        "parcu"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "arad"
+      ],
+      "message_id": 25849,
+      "sent_at": "2027-01-02T14:46:05.739974+00:00",
+      "sources": [
+        "Aradon (Arad)"
+      ],
+      "text": "📰 <b>Zece ani: De la 24,6 milioane, la 43,8 milioane</b>\n📍 Aradon (Arad)\nhttps://www.aradon.ro/aradon-stirile-judetului-arad/zece-ani-de-la-246-milioane-la-438-milioane-2292648/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Arad",
+      "title": "Zece ani: De la 24,6 milioane, la 43,8 milioane",
+      "tokens": [
+        "milio",
+        "zece"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25850,
+      "sent_at": "2027-01-02T14:50:40.933841+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Taxele locale de interes județean din Timiș, aprobate pentru 2027. Hotărârea a intrat în vigoare la 1 ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/taxele-locale-de-interes-judetean-din-timis-aprobate-pentru-2027-hotararea-a-intrat-in-vigoare-la-1-ianuarie/\n#Timis",
+      "title": "Taxele locale de interes județean din Timiș, aprobate pentru 2027. Hotărârea a intrat în vigoare la 1 ianuarie",
+      "tokens": [
+        "2027",
+        "aprob",
+        "hotar",
+        "ianua",
+        "inter",
+        "intra",
+        "judet",
+        "local",
+        "taxel",
+        "timis",
+        "vigoa"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25851,
+      "sent_at": "2027-01-02T14:50:40.933841+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Casa de Cultură a Municipiului Timișoara își reia activitatea cu publicul de luni, 4 ianuarie. Evenimentele lunii ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/casa-de-cultura-a-municipiului-timisoara-isi-reia-activitatea-cu-publicul-de-luni-4-ianuarie-evenimentele-lunii-ianuarie/\n#Timis",
+      "title": "Casa de Cultură a Municipiului Timișoara își reia activitatea cu publicul de luni, 4 ianuarie. Evenimentele lunii ianuarie",
+      "tokens": [
+        "activ",
+        "casa",
+        "cultu",
+        "eveni",
+        "ianua",
+        "luni",
+        "lunii",
+        "munic",
+        "publi",
+        "reia",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25852,
+      "sent_at": "2027-01-02T14:55:35.750143+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Handbal: Alexandru Vuin, noul manager al secției de la SCM Timișoara. Sadoveac și Fenici trec în conducere din vară</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/handbal-alexandru-vuin-noul-manager-al-sectiei-de-la-scm-timisoara-sadoveac-si-fenici-trec-in-conducere-din-vara/\n#Timis",
+      "title": "Handbal: Alexandru Vuin, noul manager al secției de la SCM Timișoara. Sadoveac și Fenici trec în conducere din vară",
+      "tokens": [
+        "alexa",
+        "condu",
+        "fenic",
+        "handb",
+        "manag",
+        "noul",
+        "sadov",
+        "secti",
+        "timis",
+        "trec",
+        "vara",
+        "vuin"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25853,
+      "sent_at": "2027-01-02T15:01:03.942305+00:00",
+      "sources": [
+        "PressAlert (Timiș)"
+      ],
+      "text": "📰 <b>O dronă intrată în spațiul aerian al României a fost doborâtă de un sistem de apărare antiaeriană</b>\n📍 PressAlert (Timiș)\nhttps://www.pressalert.ro/2027/01/o-drona-intrata-in-spatiul-aerian-al-romaniei-a-fost-doborata-de-un-sistem-de-aparare-antiaeriana/\n#Timis",
+      "title": "O dronă intrată în spațiul aerian al României a fost doborâtă de un sistem de apărare antiaeriană",
+      "tokens": [
+        "aeria",
+        "antia",
+        "apara",
+        "dobor",
+        "drona",
+        "intra",
+        "roman",
+        "siste",
+        "spati"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 25854,
+      "sent_at": "2027-01-02T15:01:03.942305+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Sezon încheiat pentru Endrick, una dintre vedetele lui Real Madrid</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/sezon-incheiat-pentru-endrick-una-dintre-vedetele-lui-real-madrid.html\n#National",
+      "title": "Sezon încheiat pentru Endrick, una dintre vedetele lui Real Madrid",
+      "tokens": [
+        "endri",
+        "inche",
+        "madri",
+        "real",
+        "sezon",
+        "vedet"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25855,
+      "sent_at": "2027-01-02T15:10:41.417679+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Dublă de baschet la Timișoara, luni, 4 ianuarie: Poli întâlnește Aradul și Petrolul Ploiești</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/dubla-de-baschet-la-timisoara-luni-4-ianuarie-poli-intalneste-aradul-si-petrolul-ploiesti/\n#Timis",
+      "title": "Dublă de baschet la Timișoara, luni, 4 ianuarie: Poli întâlnește Aradul și Petrolul Ploiești",
+      "tokens": [
+        "aradu",
+        "basch",
+        "dubla",
+        "ianua",
+        "intal",
+        "luni",
+        "petro",
+        "ploie",
+        "poli",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25856,
+      "sent_at": "2027-01-02T15:15:37.446414+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>De la tramvaie la spitale: fondurile europene atrase în Timiș în 20 de ani de UE sunt estimate la 1,8 miliarde de euro</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/de-la-tramvaie-la-spitale-fondurile-europene-atrase-in-timis-in-20-de-ani-de-ue-sunt-estimate-la-18-miliarde-de-euro/\n#Timis",
+      "title": "De la tramvaie la spitale: fondurile europene atrase în Timiș în 20 de ani de UE sunt estimate la 1,8 miliarde de euro",
+      "tokens": [
+        "atras",
+        "estim",
+        "euro",
+        "europ",
+        "fondu",
+        "milia",
+        "spita",
+        "timis",
+        "tramv"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25857,
+      "sent_at": "2027-01-02T15:20:43.142672+00:00",
+      "sources": [
+        "Opinia Timișoarei (Timiș)"
+      ],
+      "text": "📰 <b>Anul continuărilor în cinematografia mondială. Răzbunătorii, Superman, Rick O’Connell sau John Rambo revin pe marele ecran în 2027. VIDEO</b>\n📍 Opinia Timișoarei (Timiș)\nhttps://www.opiniatimisoarei.ro/anul-continuarilor-in-cinematografia-mondiala-razbunatorii-superman-rick-oconnell-sau-john-rambo-revin-pe-marele-ecran-in-2027-video/02/01/2027\n#Timis",
+      "title": "Anul continuărilor în cinematografia mondială. Răzbunătorii, Superman, Rick O’Connell sau John Rambo revin pe marele ecran în 2027. VIDEO",
+      "tokens": [
+        "2027",
+        "cinem",
+        "conne",
+        "conti",
+        "ecran",
+        "john",
+        "marel",
+        "mondi",
+        "rambo",
+        "razbu",
+        "revin",
+        "rick",
+        "super"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis",
+        "caras-severin"
+      ],
+      "message_id": 25858,
+      "sent_at": "2027-01-02T15:20:43.142672+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Facturile la curent cresc de la 1 ianuarie și în Timiș și Caraș-Severin: plus 5,29 lei la 100 kWh consumați</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/facturile-la-curent-cresc-de-la-1-ianuarie-si-in-timis-si-caras-severin-plus-529-lei-la-100-kwh-consumati/\n#Timis #CarasSeverin",
+      "title": "Facturile la curent cresc de la 1 ianuarie și în Timiș și Caraș-Severin: plus 5,29 lei la 100 kWh consumați",
+      "tokens": [
+        "caras",
+        "consu",
+        "cresc",
+        "curen",
+        "factu",
+        "ianua",
+        "plus",
+        "sever",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25859,
+      "sent_at": "2027-01-02T15:31:02.264637+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Ion „Liță” Dumitru, 77 de ani de la naștere. Fostul internațional a jucat la Politehnica și CFR Timișoara</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/ion-lita-dumitru-77-de-ani-de-la-nastere-fostul-international-a-jucat-la-politehnica-si-cfr-timisoara/\n#Timis",
+      "title": "Ion „Liță” Dumitru, 77 de ani de la naștere. Fostul internațional a jucat la Politehnica și CFR Timișoara",
+      "tokens": [
+        "dumit",
+        "fostu",
+        "inter",
+        "jucat",
+        "lita",
+        "naste",
+        "polit",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25860,
+      "sent_at": "2027-01-02T15:40:39.142072+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Recital pentru bebeluși la Sala Capitol din Timișoara, pe 16 ianuarie, cu vioară și harpă</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/recital-pentru-bebelusi-la-sala-capitol-din-timisoara-pe-16-ianuarie-cu-vioara-si-harpa/\n#Timis",
+      "title": "Recital pentru bebeluși la Sala Capitol din Timișoara, pe 16 ianuarie, cu vioară și harpă",
+      "tokens": [
+        "bebel",
+        "capit",
+        "harpa",
+        "ianua",
+        "recit",
+        "sala",
+        "timis",
+        "vioar"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25861,
+      "sent_at": "2027-01-02T15:45:38.049922+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Lugoj: bonificație de 10% pentru plata integrală a impozitelor locale până la 31 martie 2027</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/lugoj-bonificatie-de-10-pentru-plata-integrala-a-impozitelor-locale-pana-la-31-martie-2027/\n#Timis",
+      "title": "Lugoj: bonificație de 10% pentru plata integrală a impozitelor locale până la 31 martie 2027",
+      "tokens": [
+        "2027",
+        "bonif",
+        "impoz",
+        "integ",
+        "local",
+        "lugoj",
+        "marti",
+        "pana",
+        "plata"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25862,
+      "sent_at": "2027-01-02T15:50:43.909616+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Bilanț Visit Timiș: șase târguri de turism în Europa și SUA și peste 30 de evenimente susținute în 2026</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/bilant-visit-timis-sase-targuri-de-turism-in-europa-si-sua-si-peste-30-de-evenimente-sustinute-in-2026/\n#Timis",
+      "title": "Bilanț Visit Timiș: șase târguri de turism în Europa și SUA și peste 30 de evenimente susținute în 2026",
+      "tokens": [
+        "2026",
+        "bilan",
+        "europ",
+        "eveni",
+        "sase",
+        "susti",
+        "targu",
+        "timis",
+        "turis",
+        "visit"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25863,
+      "sent_at": "2027-01-02T15:50:43.909616+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Peste 4.000 de persoane și-au găsit un loc de muncă în Timiș prin AJOFM în 2026. Șomajul, la 1,26%</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/peste-4-000-de-persoane-si-au-gasit-un-loc-de-munca-in-timis-prin-ajofm-in-2026-somajul-la-126/\n#Timis",
+      "title": "Peste 4.000 de persoane și-au găsit un loc de muncă în Timiș prin AJOFM în 2026. Șomajul, la 1,26%",
+      "tokens": [
+        "2026",
+        "ajofm",
+        "gasit",
+        "munca",
+        "perso",
+        "prin",
+        "somaj",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25864,
+      "sent_at": "2027-01-02T15:55:35.274397+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Toma Dordea, 106 ani de la naștere. Academicianul care a legat cercetarea mașinilor electrice de Politehnica Timișoara</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/toma-dordea-106-ani-de-la-nastere-academicianul-care-a-legat-cercetarea-masinilor-electrice-de-politehnica-timisoara/\n#Timis",
+      "title": "Toma Dordea, 106 ani de la naștere. Academicianul care a legat cercetarea mașinilor electrice de Politehnica Timișoara",
+      "tokens": [
+        "acade",
+        "cerce",
+        "dorde",
+        "elect",
+        "legat",
+        "masin",
+        "naste",
+        "polit",
+        "timis",
+        "toma"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 25865,
+      "sent_at": "2027-01-02T15:55:35.274397+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "🚨 <b>Tesla e din nou pe val în Europa, după ce livrările s-au prăbușit în 2025</b>\n📍 HotNews (National)\nhttps://hotnews.ro/tesla-e-din-nou-pe-val-in-europa-dupa-ce-livrarile-s-au-prabusit-in-2025-2448150\n#National",
+      "title": "Tesla e din nou pe val în Europa, după ce livrările s-au prăbușit în 2025",
+      "tokens": [
+        "2025",
+        "europ",
+        "livra",
+        "prabu",
+        "tesla"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25866,
+      "sent_at": "2027-01-02T16:10:38.954529+00:00",
+      "sources": [
+        "Tion.ro (Timiș)"
+      ],
+      "text": "📰 <b>Zendaya vrea să se retragă temporar din lumina reflectoarelor, după un an plin de proiecte cinematografice</b>\n📍 Tion.ro (Timiș)\nhttps://www.tion.ro/mapamond/zendaya-vrea-sa-se-retraga-temporar-din-lumina-reflectoarelor-dupa-un-an-plin-de-proiecte-cinematografice-2413449/?utm_source=rss&amp;utm_medium=referral&amp;utm_campaign=hiraggregator\n#Timis",
+      "title": "Zendaya vrea să se retragă temporar din lumina reflectoarelor, după un an plin de proiecte cinematografice",
+      "tokens": [
+        "cinem",
+        "lumin",
+        "plin",
+        "proie",
+        "refle",
+        "retra",
+        "tempo",
+        "zenda"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis",
+        "caras-severin"
+      ],
+      "message_id": 25867,
+      "sent_at": "2027-01-02T16:10:38.954529+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Concert simfonic de Anul Nou la Caransebeș, duminică, 3 ianuarie, la Casa de Cultură „George Suru”</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/concert-simfonic-de-anul-nou-la-caransebes-duminica-3-ianuarie-la-casa-de-cultura-george-suru/\n#Timis #CarasSeverin",
+      "title": "Concert simfonic de Anul Nou la Caransebeș, duminică, 3 ianuarie, la Casa de Cultură „George Suru”",
+      "tokens": [
+        "caran",
+        "casa",
+        "conce",
+        "cultu",
+        "dumin",
+        "georg",
+        "ianua",
+        "simfo",
+        "suru"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25868,
+      "sent_at": "2027-01-02T16:15:40.662869+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Spitalul Județean Timișoara scoate la concurs 23 de posturi de asistent medical. Dosarele se depun până pe 5 ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/spitalul-judetean-timisoara-scoate-la-concurs-23-de-posturi-de-asistent-medical-dosarele-se-depun-pana-pe-5-ianuarie/\n#Timis",
+      "title": "Spitalul Județean Timișoara scoate la concurs 23 de posturi de asistent medical. Dosarele se depun până pe 5 ianuarie",
+      "tokens": [
+        "asist",
+        "concu",
+        "depun",
+        "dosar",
+        "ianua",
+        "judet",
+        "medic",
+        "pana",
+        "postu",
+        "scoat",
+        "spita",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25869,
+      "sent_at": "2027-01-02T16:20:42.337232+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Timișoara marchează în 2027 aniversări istorice: 720 de ani de la Castelul Huniade și 170 de ani de iluminat cu gaz</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/timisoara-marcheaza-in-2027-aniversari-istorice-720-de-ani-de-la-castelul-huniade-si-170-de-ani-de-iluminat-cu-gaz/\n#Timis",
+      "title": "Timișoara marchează în 2027 aniversări istorice: 720 de ani de la Castelul Huniade și 170 de ani de iluminat cu gaz",
+      "tokens": [
+        "2027",
+        "anive",
+        "caste",
+        "hunia",
+        "ilumi",
+        "istor",
+        "march",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25870,
+      "sent_at": "2027-01-02T16:20:42.337232+00:00",
+      "sources": [
+        "HotNews (National)"
+      ],
+      "text": "📰 <b>E aglomerație mare la intrarea în țară dinspre Serbia. Recomandările Poliției de Frontieră pentru șoferi</b>\n📍 HotNews (National)\nhttps://hotnews.ro/e-aglomeratie-mare-la-intrarea-in-tara-dinspre-serbia-recomandarile-politiei-de-frontiera-pentru-soferi-2448189\n#Timis",
+      "title": "E aglomerație mare la intrarea în țară dinspre Serbia. Recomandările Poliției de Frontieră pentru șoferi",
+      "tokens": [
+        "aglom",
+        "dinsp",
+        "front",
+        "intra",
+        "polit",
+        "recom",
+        "serbi",
+        "sofer",
+        "tara"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25871,
+      "sent_at": "2027-01-02T16:30:56.977884+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>ART YOUR WINTER, la Centrul de Proiecte Timișoara până pe 17 ianuarie: expoziție gratuită, ateliere și maraton de pictură</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/art-your-winter-la-centrul-de-proiecte-timisoara-pana-pe-17-ianuarie-expozitie-gratuita-ateliere-si-maraton-de-pictura/\n#Timis",
+      "title": "ART YOUR WINTER, la Centrul de Proiecte Timișoara până pe 17 ianuarie: expoziție gratuită, ateliere și maraton de pictură",
+      "tokens": [
+        "ateli",
+        "centr",
+        "expoz",
+        "gratu",
+        "ianua",
+        "marat",
+        "pana",
+        "pictu",
+        "proie",
+        "timis",
+        "winte",
+        "your"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "hunedoara"
+      ],
+      "message_id": 25872,
+      "sent_at": "2027-01-02T16:35:50.198378+00:00",
+      "sources": [
+        "Mesagerul Hunedorean (Hunedoara)"
+      ],
+      "text": "📰 <b>Cățel salvat de la 10 metri adâncime de pompierii alpiniști din Hunedoara</b>\n📍 Mesagerul Hunedorean (Hunedoara)\nhttps://www.mesagerulhunedorean.ro/catel-salvat-de-la-10-metri-adancime-de-pompierii-alpinisti-din-hunedoara/\n#Hunedoara",
+      "title": "Cățel salvat de la 10 metri adâncime de pompierii alpiniști din Hunedoara",
+      "tokens": [
+        "adanc",
+        "alpin",
+        "catel",
+        "huned",
+        "metri",
+        "pompi",
+        "salva"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25873,
+      "sent_at": "2027-01-02T16:45:41.178689+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Lugoj: parcările cu plată din zona centrală ar urma să fie introduse în ianuarie, cu o lună de avertismente, fără amenzi</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/lugoj-parcarile-cu-plata-din-zona-centrala-ar-urma-sa-fie-introduse-in-ianuarie-cu-o-luna-de-avertismente-fara-amenzi/\n#Timis",
+      "title": "Lugoj: parcările cu plată din zona centrală ar urma să fie introduse în ianuarie, cu o lună de avertismente, fără amenzi",
+      "tokens": [
+        "amenz",
+        "avert",
+        "centr",
+        "ianua",
+        "intro",
+        "lugoj",
+        "luna",
+        "parca",
+        "plata",
+        "zona"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25874,
+      "sent_at": "2027-01-02T16:45:41.178689+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Șase ofertanți concurează pentru proiectarea Sălii de Concerte din centrul Timișoarei, investiție estimată la 35-40 de milioane de euro</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/sase-ofertanti-concureaza-pentru-proiectarea-salii-de-concerte-din-centrul-timisoarei-investitie-estimata-la-35-40-de-milioane-de-euro/\n#Timis",
+      "title": "Șase ofertanți concurează pentru proiectarea Sălii de Concerte din centrul Timișoarei, investiție estimată la 35-40 de milioane de euro",
+      "tokens": [
+        "centr",
+        "conce",
+        "concu",
+        "estim",
+        "euro",
+        "inves",
+        "milio",
+        "ofert",
+        "proie",
+        "salii",
+        "sase",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25875,
+      "sent_at": "2027-01-02T16:50:41.505646+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Banatul, Regiune Gastronomică Europeană în 2028: județul Timiș participă ca membru fondator la asociația dedicată proiectului</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/banatul-regiune-gastronomica-europeana-in-2028-judetul-timis-participa-ca-membru-fondator-la-asociatia-dedicata-proiectului/\n#Timis",
+      "title": "Banatul, Regiune Gastronomică Europeană în 2028: județul Timiș participă ca membru fondator la asociația dedicată proiectului",
+      "tokens": [
+        "2028",
+        "asoci",
+        "banat",
+        "dedic",
+        "europ",
+        "fonda",
+        "gastr",
+        "judet",
+        "membr",
+        "parti",
+        "proie",
+        "regiu",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25876,
+      "sent_at": "2027-01-02T16:55:33.617215+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Enea Hodoș, folcloristul care a consemnat cântecele și poveștile Banatului, născut acum 168 de ani</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/enea-hodos-folcloristul-care-a-consemnat-cantecele-si-povestile-banatului-nascut-acum-168-de-ani/\n#Timis",
+      "title": "Enea Hodoș, folcloristul care a consemnat cântecele și poveștile Banatului, născut acum 168 de ani",
+      "tokens": [
+        "banat",
+        "cante",
+        "conse",
+        "enea",
+        "folcl",
+        "hodos",
+        "nascu",
+        "poves"
+      ]
+    },
+    {
+      "extras": [
+        [
+          "Digi24 (National)",
+          "https://www.digi24.ro/stiri/sofer-cautat-de-politistii-din-gorj-dupa-ce-a-lovit-3-copii-si-a-abandonat-masina-si-a-fugit-de-la-locul-accidentului-4103527"
+        ]
+      ],
+      "groups": [
+        "national"
+      ],
+      "message_id": 25877,
+      "sent_at": "2027-01-02T17:05:49.021713+00:00",
+      "sources": [
+        "Antena3 (National)",
+        "Digi24 (National)"
+      ],
+      "text": "🚨 <b>Alertă în Gorj: polițiștii caută un șofer care a acroșat trei copii și a fugit</b>\n📍 Antena3 (National)\nhttps://www.antena3.ro/actualitate/alerta-in-gorj-politistii-cauta-un-sofer-care-a-acrosat-trei-copii-si-a-fugit-816858.html\n#National",
+      "title": "Alertă în Gorj: polițiștii caută un șofer care a acroșat trei copii și a fugit",
+      "tokens": [
+        "acros",
+        "alert",
+        "cauta",
+        "copii",
+        "fugit",
+        "gorj",
+        "polit",
+        "sofer",
+        "trei"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25878,
+      "sent_at": "2027-01-02T17:15:39.057241+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Patinoarul și caruselul din Piața Libertății din Timișoara rămân deschise până pe 31 ianuarie. Căsuțele târgului se închid pe 7 ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/patinoarul-si-caruselul-din-piata-libertatii-din-timisoara-raman-deschise-pana-pe-31-ianuarie-casutele-targului-se-inchid-pe-7-ianuarie/\n#Timis",
+      "title": "Patinoarul și caruselul din Piața Libertății din Timișoara rămân deschise până pe 31 ianuarie. Căsuțele târgului se închid pe 7 ianuarie",
+      "tokens": [
+        "carus",
+        "casut",
+        "desch",
+        "ianua",
+        "inchi",
+        "liber",
+        "pana",
+        "patin",
+        "piata",
+        "raman",
+        "targu",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 25879,
+      "sent_at": "2027-01-02T17:15:39.057241+00:00",
+      "sources": [
+        "G4Media (National)"
+      ],
+      "text": "🚨 <b>Un atac israelian a provocat prăbușirea instalației nucleare iraniene de la Natanz, susține un oficial din domeniul Apărării</b>\n📍 G4Media (National)\nhttps://www.g4media.ro/un-atac-israelian-a-provocat-prabusirea-instalatiei-nucleare-iraniene-de-la-natanz-sustine-un-oficial-din-domeniul-apararii.html\n#National",
+      "title": "Un atac israelian a provocat prăbușirea instalației nucleare iraniene de la Natanz, susține un oficial din domeniul Apărării",
+      "tokens": [
+        "apara",
+        "atac",
+        "domen",
+        "insta",
+        "irani",
+        "israe",
+        "natan",
+        "nucle",
+        "prabu",
+        "provo",
+        "susti"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25880,
+      "sent_at": "2027-01-02T17:20:40.021326+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Russell Crowe cântă pe 26 mai în Parcul Rozelor din Timișoara. Biletele pornesc de la 250 de lei, cele pentru București sunt epuizate</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/russell-crowe-canta-pe-26-mai-in-parcul-rozelor-din-timisoara-biletele-pornesc-de-la-250-de-lei-cele-pentru-bucuresti-sunt-epuizate/\n#Timis",
+      "title": "Russell Crowe cântă pe 26 mai în Parcul Rozelor din Timișoara. Biletele pornesc de la 250 de lei, cele pentru București sunt epuizate",
+      "tokens": [
+        "bilet",
+        "bucur",
+        "canta",
+        "crowe",
+        "epuiz",
+        "parcu",
+        "porne",
+        "rozel",
+        "russe",
+        "timis"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis",
+        "caras-severin"
+      ],
+      "message_id": 25881,
+      "sent_at": "2027-01-02T17:30:53.677634+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Cupa României la handbal feminin, pe 17 ianuarie: CSU UVT Timișoara joacă acasă cu CSM Târgu Jiu, CSU Reșița merge la Unirea Dobroești</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/cupa-romaniei-la-handbal-feminin-pe-17-ianuarie-csu-uvt-timisoara-joaca-acasa-cu-csm-targu-jiu-csu-resita-merge-la-unirea-dobroesti/\n#Timis #CarasSeverin",
+      "title": "Cupa României la handbal feminin, pe 17 ianuarie: CSU UVT Timișoara joacă acasă cu CSM Târgu Jiu, CSU Reșița merge la Unirea Dobroești",
+      "tokens": [
+        "acasa",
+        "cupa",
+        "dobro",
+        "femin",
+        "handb",
+        "ianua",
+        "joaca",
+        "merge",
+        "resit",
+        "roman",
+        "targu",
+        "timis",
+        "unire"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25882,
+      "sent_at": "2027-01-02T17:30:53.677634+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>„Valsuri imperiale”, marți, 5 ianuarie, la Sala Capitol din Timișoara. Programul Filarmonicii Banatul în luna ianuarie</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/valsuri-imperiale-marti-5-ianuarie-la-sala-capitol-din-timisoara-programul-filarmonicii-banatul-in-luna-ianuarie/\n#Timis",
+      "title": "„Valsuri imperiale”, marți, 5 ianuarie, la Sala Capitol din Timișoara. Programul Filarmonicii Banatul în luna ianuarie",
+      "tokens": [
+        "banat",
+        "capit",
+        "filar",
+        "ianua",
+        "imper",
+        "luna",
+        "marti",
+        "progr",
+        "sala",
+        "timis",
+        "valsu"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "timis"
+      ],
+      "message_id": 25883,
+      "sent_at": "2027-01-02T17:30:53.677634+00:00",
+      "sources": [
+        "Banat24 (Timiș/Banat)"
+      ],
+      "text": "📰 <b>Primăria Lugoj are un site nou: 58 de formulare, plata impozitelor și sesizări online, la aceeași adresă</b>\n📍 Banat24 (Timiș/Banat)\nhttps://banat24.ro/primaria-lugoj-are-un-site-nou-58-de-formulare-plata-impozitelor-si-sesizari-online-la-aceeasi-adresa/\n#Timis",
+      "title": "Primăria Lugoj are un site nou: 58 de formulare, plata impozitelor și sesizări online, la aceeași adresă",
+      "tokens": [
+        "aceea",
+        "adres",
+        "formu",
+        "impoz",
+        "lugoj",
+        "onlin",
+        "plata",
+        "prima",
+        "sesiz",
+        "site"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "national"
+      ],
+      "message_id": 25884,
+      "sent_at": "2027-01-02T17:30:53.677634+00:00",
+      "sources": [
+        "Adevarul (National)"
+      ],
+      "text": "🚨 <b>Tânăr de 22 de ani, arestat preventiv după ce a atacat doi vecini cu sabia. Unul a fost lovit la cap, iar celălalt a rămas fără două degete</b>\n📍 Adevarul (National)\nhttps://adevarul.ro/stiri-interne/societate/tanar-de-22-de-ani-arestat-preventiv-dupa-ce-a-2583384.html\n#National",
+      "title": "Tânăr de 22 de ani, arestat preventiv după ce a atacat doi vecini cu sabia. Unul a fost lovit la cap, iar celălalt a rămas fără două degete",
+      "tokens": [
+        "arest",
+        "ataca",
+        "celal",
+        "deget",
+        "lovit",
+        "preve",
+        "ramas",
+        "sabia",
+        "tanar",
+        "unul",
+        "vecin"
+      ]
+    },
+    {
+      "extras": [],
+      "groups": [
+        "hunedoara"
+      ],
+      "message_id": 25885,
+      "sent_at": "2027-01-02T17:40:38.907066+00:00",
+      "sources": [
+        "Servus Press (Hunedoara)"
+      ],
+      "text": "📰 <b>Incendiu într-un apartament din Petroșani. O femeie de 65 de ani a fost găsită fără viață</b>\n📍 Servus Press (Hunedoara)\nhttps://servuspress.ro/incendiu-intr-un-apartament-din-petrosani-o-femeie-de-65-de-ani-a-fost-gasita-fara-viata_354519.html\n#Hunedoara",
+      "title": "Incendiu într-un apartament din Petroșani. O femeie de 65 de ani a fost găsită fără viață",
+      "tokens": [
+        "apart",
+        "femei",
+        "gasit",
+        "incen",
+        "petro",
+        "viata"
+      ]
+    }
+  ],
+  "update_offset": 276766168
+}
